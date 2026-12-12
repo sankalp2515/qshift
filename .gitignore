@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.venv/
+/qnx-hackathon/QNX Global Hackathon Product Brief.docx

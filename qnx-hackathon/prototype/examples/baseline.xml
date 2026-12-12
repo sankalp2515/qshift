@@ -1,0 +1,14 @@
+<SLM:system>
+  <SLM:component name="sensor-service">
+    <SLM:command>/opt/demo/bin/sensor-service</SLM:command>
+    <SLM:waitfor wait="pathname">/dev/demo-sensor</SLM:waitfor>
+  </SLM:component>
+  <SLM:component name="status-service">
+    <SLM:command>/opt/demo/bin/status-service</SLM:command>
+    <SLM:depend>sensor-service</SLM:depend>
+  </SLM:component>
+  <SLM:component name="operator-display">
+    <SLM:command>/opt/demo/bin/operator-display</SLM:command>
+    <SLM:depend>status-service</SLM:depend>
+  </SLM:component>
+</SLM:system>
