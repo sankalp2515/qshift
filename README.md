@@ -37,3 +37,5 @@ If you are new to QNX, start by running the demo and comparing the two XML files
 ## Submission
 
 **Deadline: 16 December 2026 at 12:30 a.m. IST** (15 December at 2:00 p.m. EST). The [submission checklist](SUBMISSION.md) includes the official deliverables, a Devpost description draft and a recording plan.
+
+The [team playbook](docs/hackathon-playbook.md) records the problem selection, product and engineering gates, historical winner evidence, and the current decision on scope.
