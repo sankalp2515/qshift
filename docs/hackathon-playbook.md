@@ -4,6 +4,8 @@ Decision review for 13 December 2026. This updates the competitive assessment in
 
 ## Current decision
 
+The [selection evidence review](selection-evidence.md) supersedes this section's earlier recommendation. It holds SLM readiness as fallback and proposes a gated feasibility spike on QNX recovery migration.
+
 **GO for a short validation sprint on SLM readiness review. PIVOT the pitch from general startup analysis to one pre-merge decision on an existing SLM configuration.** The product question is whether an embedded integration reviewer can tell that a change dropped a required wait even though the launch dependencies stayed the same.
 
 **Provisional problem statement.** When reviewing changes to an existing QNX 8.0 SLM configuration, an embedded integration reviewer needs to identify whether a downstream service has lost a required readiness wait before approving the change. The team needs to verify how reviewers catch this today, whether a representative example exists, and whether a separate contract costs less to maintain than the review effort it saves.
