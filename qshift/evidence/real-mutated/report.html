@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>QShift report: slm.xml</title><style>
+body{font-family:"IBM Plex Sans",Calibri,Arial,sans-serif;background:#F8FAFC;color:#0F172A;margin:0}
+main{max-width:1180px;margin:0 auto;padding:32px 28px 64px}
+h1{font-size:30px;margin:0 0 4px} h2{font-size:21px;margin:36px 0 12px}
+.sub{color:#475569;margin:0 0 20px}
+.verdict{border-radius:12px;padding:18px 22px;color:#fff;font-size:22px;font-weight:700;margin:18px 0}
+.chips span{display:inline-block;border-radius:999px;padding:4px 12px;margin-right:8px;color:#fff;font-size:14px}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:14px}
+th{background:#0F172A;color:#fff;text-align:left;padding:8px} td{padding:7px 8px;border-top:1px solid #E2E8F0;vertical-align:top}
+code,pre{font-family:"IBM Plex Mono",Consolas,monospace;font-size:13px}
+pre{background:#0F172A;color:#E2E8F0;padding:12px;border-radius:8px;overflow:auto;max-height:320px}
+.tag{font-weight:700} .muted{color:#64748B;font-size:13px}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:14px}
+.synthetic{background:#B42318;color:#fff;padding:10px 14px;border-radius:8px;font-weight:700}
+footer{margin-top:40px;color:#64748B;font-size:13px}
+</style></head><body><main>
+<h1>QShift migration report</h1><p class="sub">slm.xml → QPLMS · 2026-12-14T14:04:07.834668+00:00</p>
+<p class="muted">Target: <code>QNX qshift 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64</code> · SDP: </p>
+<div class="verdict" style="background:#B42318">NOT EQUIVALENT: the migrated config recovers differently</div>
+<p><span class="tag" style="color:#B42318">✗</span> O4 term_before(client): FAIL under plms: missing old PID TERM for client</p>
+<p><span class="tag" style="color:#B42318">✗</span> O5 relaunched(client): FAIL under plms: kept pid 32944206</p>
+<p><span class="tag" style="color:#B42318">✗</span> O6 start_after(client): FAIL under plms: missing new PID START for client</p>
+<h2>Recovery timelines</h2><div class="lanes">
+<div class="card"><b>SLM (original)</b><svg viewBox="0 0 686 168" width="100%" role="img" aria-label="process timeline"><text x="0" y="25" font-size="14" font-weight="700" fill="#0F172A">server</text><line x1="110" y1="20" x2="676" y2="20" stroke="#CBD5E1" stroke-width="2"/><text x="0" y="71" font-size="14" font-weight="700" fill="#0F172A">client</text><line x1="110" y1="66" x2="676" y2="66" stroke="#CBD5E1" stroke-width="2"/><text x="0" y="117" font-size="14" font-weight="700" fill="#0F172A">control</text><line x1="110" y1="112" x2="676" y2="112" stroke="#CBD5E1" stroke-width="2"/><circle cx="142.0" cy="20" r="8" fill="#15803D"><title>START server pid 31035467</title></circle><text x="142.0" y="42" font-size="10" text-anchor="middle" fill="#334155">START 31035467</text><circle cx="206.0" cy="66" r="8" fill="#15803D"><title>START client pid 31055949</title></circle><text x="206.0" y="88" font-size="10" text-anchor="middle" fill="#334155">START 31055949</text><circle cx="270.0" cy="112" r="8" fill="#15803D"><title>START control pid 31055950</title></circle><text x="270.0" y="134" font-size="10" text-anchor="middle" fill="#334155">START 31055950</text><line x1="334.0" y1="4" x2="334.0" y2="164" stroke="#0E7C86" stroke-dasharray="5 4" stroke-width="2"/><text x="338.0" y="12" font-size="11" fill="#0E7C86">restart</text><circle cx="398.0" cy="66" r="8" fill="#F59E0B"><title>TERM client pid 31055949</title></circle><text x="398.0" y="88" font-size="10" text-anchor="middle" fill="#334155">TERM 31055949</text><circle cx="462.0" cy="20" r="8" fill="#F59E0B"><title>TERM server pid 31035467</title></circle><text x="462.0" y="42" font-size="10" text-anchor="middle" fill="#334155">TERM 31035467</text><circle cx="526.0" cy="20" r="8" fill="#15803D"><title>START server pid 31576123</title></circle><text x="526.0" y="42" font-size="10" text-anchor="middle" fill="#334155">START 31576123</text><circle cx="590.0" cy="66" r="8" fill="#15803D"><title>START client pid 31617100</title></circle><text x="590.0" y="88" font-size="10" text-anchor="middle" fill="#334155">START 31617100</text></svg></div>
+<div class="card"><b>QPLMS (migrated)</b><svg viewBox="0 0 558 168" width="100%" role="img" aria-label="process timeline"><text x="0" y="25" font-size="14" font-weight="700" fill="#0F172A">server</text><line x1="110" y1="20" x2="548" y2="20" stroke="#CBD5E1" stroke-width="2"/><text x="0" y="71" font-size="14" font-weight="700" fill="#0F172A">client</text><line x1="110" y1="66" x2="548" y2="66" stroke="#B42318" stroke-width="2"/><text x="0" y="117" font-size="14" font-weight="700" fill="#0F172A">control</text><line x1="110" y1="112" x2="548" y2="112" stroke="#CBD5E1" stroke-width="2"/><circle cx="142.0" cy="20" r="8" fill="#15803D"><title>START server pid 32927819</title></circle><text x="142.0" y="42" font-size="10" text-anchor="middle" fill="#334155">START 32927819</text><circle cx="206.0" cy="66" r="8" fill="#15803D"><title>START client pid 32944206</title></circle><text x="206.0" y="88" font-size="10" text-anchor="middle" fill="#334155">START 32944206</text><circle cx="270.0" cy="112" r="8" fill="#15803D"><title>START control pid 32944205</title></circle><text x="270.0" y="134" font-size="10" text-anchor="middle" fill="#334155">START 32944205</text><line x1="334.0" y1="4" x2="334.0" y2="164" stroke="#0E7C86" stroke-dasharray="5 4" stroke-width="2"/><text x="338.0" y="12" font-size="11" fill="#0E7C86">restart</text><circle cx="398.0" cy="20" r="8" fill="#F59E0B"><title>TERM server pid 32927819</title></circle><text x="398.0" y="42" font-size="10" text-anchor="middle" fill="#334155">TERM 32927819</text><circle cx="462.0" cy="20" r="8" fill="#15803D"><title>START server pid 33460276</title></circle><text x="462.0" y="42" font-size="10" text-anchor="middle" fill="#334155">START 33460276</text></svg></div>
+</div>
+<h2>Recovery obligations (derived from the SLM config)</h2>
+<table><tr><th>ID</th><th>Obligation</th><th>SLM line</th><th>SLM run</th><th>QPLMS run</th></tr>
+<tr><td>O1</td><td>server starts before client</td><td>10</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#15803D">PASS</td></tr>
+<tr><td>O2</td><td>server starts before control</td><td>16</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#15803D">PASS</td></tr>
+<tr><td>O3</td><td>server comes back with a new process after restart(server)</td><td>3</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#15803D">PASS</td></tr>
+<tr><td>O4</td><td>client receives TERM before server (session dependency)</td><td>10</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#B42318">FAIL</td></tr>
+<tr><td>O5</td><td>client comes back with a new process</td><td>10</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#B42318">FAIL</td></tr>
+<tr><td>O6</td><td>client starts again only after server is back</td><td>10</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#B42318">FAIL</td></tr>
+<tr><td>O7</td><td>control keeps its process: stateless dependency on server</td><td>15</td><td class="tag" style="color:#15803D">PASS</td><td class="tag" style="color:#15803D">PASS</td></tr>
+</table>
+<h2>Mapping ledger</h2><p class="chips"><span style="background:#15803D">EXACT 15</span><span style="background:#B54708">CHANGED 3</span><span style="background:#B42318">UNSUPPORTED 0</span></p>
+<table><tr><th>Status</th><th>Component</th><th>SLM (line)</th><th>QPLMS (line)</th><th>Why</th></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>server</td><td><code>&lt;SLM:component name=&quot;server&quot;&gt;</code> (3)</td><td><code>component &quot;server&quot;</code> (4)</td><td>SLM:component becomes a QPLMS component block with the same name. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>server</td><td><code>&lt;SLM:command&gt;/bin/sh&lt;/SLM:command&gt;</code> (4)</td><td><code>command = &quot;/bin/sh&quot;</code> (6)</td><td>The executable path becomes task &quot;main&quot; command. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>server</td><td><code>&lt;SLM:args&gt;@FIXTURE@ server @TRACE@ @READY@&lt;/SLM:args&gt;</code> (5)</td><td><code>args = &quot;@FIXTURE@ server @TRACE@ @READY@&quot;</code> (7)</td><td>SLM:args becomes task &quot;main&quot; args. Check quoting: QPLMS strings cannot contain double quotes. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>server</td><td><code>&lt;SLM:waitfor wait=&quot;pathname&quot;&gt;@FIXTURE_DIR@/server.ready&lt;/SLM:waitfor&gt;</code> (6)</td><td><code>waitfor_pathname(&quot;@FIXTURE_DIR@/server.ready&quot;, 100, 5000)</code> (9)</td><td>waitfor_pathname(path, poll_ms, timeout_ms). Both use milliseconds. Values not set in SLM come from slm&#x27;s documented defaults (-t 100 ms poll, -T 50000 ms total), written out explicitly because QPLMS needs them. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/waitfor_pathname.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>server</td><td><code>&lt;SLM:stop&gt;15&lt;/SLM:stop&gt;</code> (7)</td><td><code>signal = 15</code> (12)</td><td>Stop signal becomes task &quot;stop&quot; signal; timeout becomes term_timeout; child=true becomes TERMINATE_CHILD. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#B54708">CHANGED</td><td>server</td><td><code>(no repair element: slm -r restart)</code> (3)</td><td><code>repair = &quot;RESTART&quot;, max_tries = 2, wait_time = 0</code> (16)</td><td>SLM restarts with a back-off that grows by the same step each attempt (-b / backoff) and a rate limit (-R, default 2/min). QPLMS recovery uses repair=RESTART with max_tries and a fixed wait_time. QShift emits max_tries from the rate limit and wait_time from the first back-off step; the growth is lost. Emitted from -R 2/min and a 0 s back-off step. VERIFY-ON-GUEST: wait_time units. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>client</td><td><code>&lt;SLM:component name=&quot;client&quot;&gt;</code> (9)</td><td><code>component &quot;client&quot;</code> (24)</td><td>SLM:component becomes a QPLMS component block with the same name. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>client</td><td><code>&lt;SLM:depend state=&quot;session&quot;&gt;server&lt;/SLM:depend&gt;</code> (10)</td><td><code>&quot;server:session&quot;</code> (25)</td><td>Both SLM and QPLMS define session (dependent is stopped first when the prerequisite stops or restarts) and stateless (dependent unaffected) the same way. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/depend.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>client</td><td><code>&lt;SLM:command&gt;/bin/sh&lt;/SLM:command&gt;</code> (11)</td><td><code>command = &quot;/bin/sh&quot;</code> (27)</td><td>The executable path becomes task &quot;main&quot; command. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>client</td><td><code>&lt;SLM:args&gt;@FIXTURE@ client @TRACE@ @READY@&lt;/SLM:args&gt;</code> (12)</td><td><code>args = &quot;@FIXTURE@ client @TRACE@ @READY@&quot;</code> (28)</td><td>SLM:args becomes task &quot;main&quot; args. Check quoting: QPLMS strings cannot contain double quotes. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>client</td><td><code>&lt;SLM:stop&gt;15&lt;/SLM:stop&gt;</code> (13)</td><td><code>signal = 15</code> (32)</td><td>Stop signal becomes task &quot;stop&quot; signal; timeout becomes term_timeout; child=true becomes TERMINATE_CHILD. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#B54708">CHANGED</td><td>client</td><td><code>(no repair element: slm -r restart)</code> (9)</td><td><code>repair = &quot;RESTART&quot;, max_tries = 2, wait_time = 0</code> (36)</td><td>SLM restarts with a back-off that grows by the same step each attempt (-b / backoff) and a rate limit (-R, default 2/min). QPLMS recovery uses repair=RESTART with max_tries and a fixed wait_time. QShift emits max_tries from the rate limit and wait_time from the first back-off step; the growth is lost. Emitted from -R 2/min and a 0 s back-off step. VERIFY-ON-GUEST: wait_time units. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>control</td><td><code>&lt;SLM:component name=&quot;control&quot;&gt;</code> (15)</td><td><code>component &quot;control&quot;</code> (44)</td><td>SLM:component becomes a QPLMS component block with the same name. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>control</td><td><code>&lt;SLM:depend state=&quot;stateless&quot;&gt;server&lt;/SLM:depend&gt;</code> (16)</td><td><code>&quot;server:stateless&quot;</code> (45)</td><td>Both SLM and QPLMS define session (dependent is stopped first when the prerequisite stops or restarts) and stateless (dependent unaffected) the same way. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/depend.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>control</td><td><code>&lt;SLM:command&gt;/bin/sh&lt;/SLM:command&gt;</code> (17)</td><td><code>command = &quot;/bin/sh&quot;</code> (47)</td><td>The executable path becomes task &quot;main&quot; command. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>control</td><td><code>&lt;SLM:args&gt;@FIXTURE@ control @TRACE@ @READY@&lt;/SLM:args&gt;</code> (18)</td><td><code>args = &quot;@FIXTURE@ control @TRACE@ @READY@&quot;</code> (48)</td><td>SLM:args becomes task &quot;main&quot; args. Check quoting: QPLMS strings cannot contain double quotes. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#15803D">EXACT</td><td>control</td><td><code>&lt;SLM:stop&gt;15&lt;/SLM:stop&gt;</code> (19)</td><td><code>signal = 15</code> (52)</td><td>Stop signal becomes task &quot;stop&quot; signal; timeout becomes term_timeout; child=true becomes TERMINATE_CHILD. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+<tr><td class="tag" style="color:#B54708">CHANGED</td><td>control</td><td><code>(no repair element: slm -r restart)</code> (15)</td><td><code>repair = &quot;RESTART&quot;, max_tries = 2, wait_time = 0</code> (56)</td><td>SLM restarts with a back-off that grows by the same step each attempt (-b / backoff) and a rate limit (-R, default 2/min). QPLMS recovery uses repair=RESTART with max_tries and a fixed wait_time. QShift emits max_tries from the rate limit and wait_time from the first back-off step; the growth is lost. Emitted from -R 2/min and a 0 s back-off step. VERIFY-ON-GUEST: wait_time units. <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html">doc</a> <a href="https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html">doc</a></td></tr>
+</table>
+<h2>Raw evidence</h2>
+<p class="muted">slm/events.tsv</p><pre>START	server	31035467
+START	client	31055949
+START	control	31055950
+RESTART
+TERM	client	31055949
+TERM	server	31035467
+START	server	31576123
+START	client	31617100
+</pre>
+<p class="muted">slm/before.txt</p><pre>server   
+client   
+control  
+</pre>
+<p class="muted">slm/after.txt</p><pre>server   
+client   
+control  
+</pre>
+<p class="muted">slm/liveness.txt</p><pre>control 31055950 alive
+client 31617100 alive
+server 31576123 alive
+</pre>
+<p class="muted">slm/ctl.log</p><pre></pre>
+<p class="muted">plms/events.tsv</p><pre>START	server	32927819
+START	client	32944206
+START	control	32944205
+RESTART
+TERM	server	32927819
+START	server	33460276
+</pre>
+<p class="muted">plms/before.txt</p><pre>plmsctrl: 	 component             	 status               	 pid 
+plmsctrl: 	 server                	 STARTED              	 32927819 
+plmsctrl: 	 client                	 STARTED              	 32944206 
+plmsctrl: 	 control               	 STARTED              	 32944205 
+</pre>
+<p class="muted">plms/after.txt</p><pre>plmsctrl: 	 component             	 status               	 pid 
+plmsctrl: 	 server                	 STARTED              	 33460276 
+plmsctrl: 	 client                	 STARTED              	 32944206 
+plmsctrl: 	 control               	 STARTED              	 32944205 
+</pre>
+<p class="muted">plms/liveness.txt</p><pre>control 32944205 alive
+client 32944206 alive
+server 33460276 alive
+</pre>
+<p class="muted">plms/ctl.log</p><pre>plmsctrl: command successful
+plmsctrl: command successful
+</pre>
+<footer>QShift produces migration regression evidence on a development target. It is not a safety-certification artefact. Equivalence is claimed only from traces captured on a QNX target; static conversion alone is reported as UNVERIFIED.</footer></main></body></html>

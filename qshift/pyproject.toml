@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qshift"
+dynamic = ["version"]
+description = "Migrate QNX SLM startup configs to QPLMS and prove on a QNX 8.0 target that recovery is unchanged."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Embedded Systems",
+  "Environment :: Console",
+]
+
+[project.scripts]
+qshift = "qshift.cli:main"
+
+[tool.setuptools]
+packages = ["qshift"]
+
+[tool.setuptools.dynamic]
+version = { attr = "qshift.__version__" }
+
+[tool.setuptools.package-data]
+qshift = ["rules.json", "ui/app.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -2,3 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 /qnx-hackathon/QNX Global Hackathon Product Brief.docx
+
+# QShift scratch output
+qshift/demo-out/
+qshift/.impeccable/review-*.html

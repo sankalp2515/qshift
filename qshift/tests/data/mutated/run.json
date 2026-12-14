@@ -1,0 +1,15 @@
+{
+  "created": "2026-12-14T00:00:00+00:00",
+  "guest": {
+    "sdp": null,
+    "tools": {},
+    "uname": null
+  },
+  "operation": {
+    "op": "restart",
+    "target": "server"
+  },
+  "replay": true,
+  "run_id": "mutated",
+  "synthetic": true
+}

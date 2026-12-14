@@ -1,0 +1,3 @@
+server 1131 alive
+client 1132 alive
+control 1113 alive

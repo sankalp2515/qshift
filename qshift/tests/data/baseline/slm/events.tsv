@@ -1,0 +1,8 @@
+START	server	1111
+START	client	1123
+START	control	1113
+RESTART
+TERM	client	1123
+TERM	server	1111
+START	server	1131
+START	client	1132

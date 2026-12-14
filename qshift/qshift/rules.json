@@ -1,0 +1,43 @@
+{
+  "_about": "QShift mapping rules: SLM construct -> QPLMS construct. Status EXACT = same documented behaviour; CHANGED = behaviour or format differs, read 'why'; UNSUPPORTED = no QPLMS equivalent emitted, manual action needed. Every rule cites the docs that define both sides.",
+  "docs": {
+    "slm": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html",
+    "plms_config": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/config_plms.html",
+    "plms_depend": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/depend.html",
+    "plms_waitfor_pathname": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/waitfor_pathname.html",
+    "plms_migration": "https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_migration_guide.html"
+  },
+  "rules": {
+    "component": {"status": "EXACT", "why": "SLM:component becomes a QPLMS component block with the same name.", "docs": ["slm", "plms_config"]},
+    "command": {"status": "EXACT", "why": "The executable path becomes task \"main\" command.", "docs": ["slm", "plms_config"]},
+    "args": {"status": "EXACT", "why": "SLM:args becomes task \"main\" args. Check quoting: QPLMS strings cannot contain double quotes.", "docs": ["slm", "plms_config"]},
+    "launch.critical": {"status": "CHANGED", "why": "SLM launch=critical crashes the system if the process dies. Emitted as options = [\"CRITICAL\"]; confirm QPLMS gives the same system-level effect on your target.", "docs": ["slm", "plms_config"]},
+    "launch.other": {"status": "UNSUPPORTED", "why": "This SLM launch option has no documented QPLMS equivalent. Not emitted.", "docs": ["slm", "plms_config"]},
+    "depend.explicit": {"status": "EXACT", "why": "Both SLM and QPLMS define session (dependent is stopped first when the prerequisite stops or restarts) and stateless (dependent unaffected) the same way.", "docs": ["slm", "plms_depend"]},
+    "depend.unspecified": {"status": "CHANGED", "why": "SLM's documentation does not state the default when state is omitted. QShift emits session (the conservative choice that restarts the dependent with its server) and flags it. Run qshift verify: the target run shows what your SLM actually did.", "docs": ["slm", "plms_depend"]},
+    "depend.prereq_restart": {"status": "CHANGED", "why": "QPLMS-only behaviour: if a prerequisite has failed, starting a dependent starts the prerequisite again even if its recovery says it should not be started. SLM documents no such rule.", "docs": ["plms_depend"]},
+    "waitfor.none": {"status": "EXACT", "why": "No wait: dependents start right after launch.", "docs": ["slm", "plms_config"]},
+    "waitfor.pathname": {"status": "EXACT", "why": "waitfor_pathname(path, poll_ms, timeout_ms). Both use milliseconds. Values not set in SLM come from slm's documented defaults (-t 100 ms poll, -T 50000 ms total), written out explicitly because QPLMS needs them.", "docs": ["slm", "plms_waitfor_pathname"]},
+    "waitfor.delay": {"status": "EXACT", "why": "SLM delay (milliseconds) becomes waitfor_delay(ms).", "docs": ["slm", "plms_config"]},
+    "waitfor.exits": {"status": "CHANGED", "why": "SLM waits for the expected exit code and restarts the process if it differs. QPLMS exec_expect_exit(code, timeout) launches and checks the exit; a mismatch is a start failure handled by the recovery task, not an implicit relaunch.", "docs": ["slm", "plms_config"]},
+    "waitfor.blocks": {"status": "UNSUPPORTED", "why": "SLM can wait for a thread to become RECV-blocked. QPLMS has no equivalent; the closest is waitfor_attachname() if the server attaches a name. Not emitted.", "docs": ["slm", "plms_config"]},
+    "repair.restart": {"status": "CHANGED", "why": "SLM restarts with a back-off that grows by the same step each attempt (-b / backoff) and a rate limit (-R, default 2/min). QPLMS recovery uses repair=RESTART with max_tries and a fixed wait_time. QShift emits max_tries from the rate limit and wait_time from the first back-off step; the growth is lost.", "docs": ["slm", "plms_config"]},
+    "repair.none": {"status": "EXACT", "why": "No recovery action in either supervisor.", "docs": ["slm", "plms_config"]},
+    "repair.stop": {"status": "CHANGED", "why": "SLM stop: stops components that depend on the failed one. QPLMS repair=STOP is emitted; its effect on dependents follows the depend types. Verify on target.", "docs": ["slm", "plms_config"]},
+    "stop.signal": {"status": "EXACT", "why": "Stop signal becomes task \"stop\" signal; timeout becomes term_timeout; child=true becomes TERMINATE_CHILD.", "docs": ["slm", "plms_config"]},
+    "stop.none": {"status": "UNSUPPORTED", "why": "SLM stop=\"none\" never signals the process. QPLMS has no documented no-op stop; QShift leaves the default stop task and flags it.", "docs": ["slm", "plms_config"]},
+    "envvar": {"status": "EXACT", "why": "Environment variables become env = [...]; clear=login/all becomes CLEAR_ENV_LOGIN / CLEAR_ENV_ALL.", "docs": ["slm", "plms_config"]},
+    "user": {"status": "EXACT", "why": "uid, :gid or uid:gid passes through.", "docs": ["slm", "plms_config"]},
+    "priority": {"status": "CHANGED", "why": "SLM takes a priority algorithm; QPLMS expects \"policy:priority:parameters\". Passed through for review.", "docs": ["slm", "plms_config"]},
+    "cd": {"status": "EXACT", "why": "SLM:cd becomes cwd.", "docs": ["slm", "plms_config"]},
+    "runmask": {"status": "EXACT", "why": "Runmask passes through as an integer.", "docs": ["slm", "plms_config"]},
+    "type": {"status": "EXACT", "why": "SLM:type (security type) becomes stype.", "docs": ["slm", "plms_config"]},
+    "tty": {"status": "EXACT", "why": "SLM:tty becomes tty.", "docs": ["slm", "plms_config"]},
+    "ability": {"status": "CHANGED", "why": "Abilities pass through as a list; check names against your security policy.", "docs": ["slm", "plms_config"]},
+    "groups": {"status": "EXACT", "why": "Group IDs pass through as a list.", "docs": ["slm", "plms_config"]},
+    "stdio": {"status": "CHANGED", "why": "SLM iomode becomes \"filename:mode\". Check the mode letters on target.", "docs": ["slm", "plms_config"]},
+    "rlimit": {"status": "CHANGED", "why": "resource:soft:hard becomes \"rlimit:cur[:max]\" entries. Resource names may differ.", "docs": ["slm", "plms_config"]},
+    "debug": {"status": "UNSUPPORTED", "why": "SLM's alternate debug argument list has no QPLMS equivalent. Not emitted.", "docs": ["slm", "plms_config"]},
+    "module": {"status": "EXACT", "why": "SLM modules become QPLMS module blocks listing the same members.", "docs": ["slm", "plms_config"]}
+  }
+}

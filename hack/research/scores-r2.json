@@ -1,0 +1,9 @@
+{
+  "criteria": {"Technological Implementation": 25, "Design": 25, "Potential Impact": 25, "Innovation & AI Creativity": 25, "Feasibility (40h)": 60, "Demo-ability": 40},
+  "options": {
+    "H Silent-divergence parity for ports": {"Technological Implementation": 4, "Design": 4, "Potential Impact": 5, "Innovation & AI Creativity": 5, "Feasibility (40h)": 3, "Demo-ability": 5},
+    "C SLM->QPLMS migration + equivalence": {"Technological Implementation": 4, "Design": 3, "Potential Impact": 3, "Innovation & AI Creativity": 4, "Feasibility (40h)": 2, "Demo-ability": 4},
+    "G Startup readiness test (Codex)": {"Technological Implementation": 3, "Design": 3, "Potential Impact": 3, "Innovation & AI Creativity": 2, "Feasibility (40h)": 4, "Demo-ability": 4},
+    "A SLM checker (host only)": {"Technological Implementation": 2, "Design": 3, "Potential Impact": 2, "Innovation & AI Creativity": 2, "Feasibility (40h)": 5, "Demo-ability": 3}
+  }
+}

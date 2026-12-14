@@ -1,5 +1,7 @@
 # QNX selection evidence and business case
 
+The [validation decision](qplms-validation.md) records the completed feasibility work and the remaining gates.
+
 **Decision on 13 December 2026. Hold the SLM readiness checker as the finished fallback. Give the next feasibility spike to QNX recovery migration review.** The earlier deck presented a verified demo and a product hypothesis. It gave us too little evidence to select the existing idea as our strongest bid.
 
 ## What the evidence supports

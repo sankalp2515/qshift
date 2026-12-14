@@ -1,0 +1,8 @@
+START	server	4111
+START	client	4123
+START	control	4113
+RESTART
+TERM	client	4123
+TERM	server	4111
+START	server	4131
+START	client	4132

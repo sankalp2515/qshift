@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T19:13:08+00:00",
+  "title": "Design System: QShift",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "purpose": "Page ground.",
+        "dark": "#0d1517",
+        "cssVar": "--paper",
+        "canonical": "#f5f7f6",
+        "oklch": "oklch(97.4% 0.002 165.1)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262726",
+          "#444545",
+          "#656666",
+          "#888989",
+          "#adaeae",
+          "#d0d1d1",
+          "#eeeeee"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "purpose": "Secondary ground; skeleton midpoint.",
+        "dark": "#121d20",
+        "cssVar": "--paper-2",
+        "canonical": "#eaefed",
+        "oklch": "oklch(94.8% 0.006 170.4)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#252726",
+          "#434645",
+          "#636765",
+          "#868a89",
+          "#acafad",
+          "#cfd1d1",
+          "#edefee"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "purpose": "Every panel, field, button and stamp face.",
+        "dark": "#101a1c",
+        "cssVar": "--sheet",
+        "canonical": "#fbfcfb",
+        "oklch": "oklch(99.0% 0.002 145.6)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#262626",
+          "#454545",
+          "#656665",
+          "#888988",
+          "#adaead",
+          "#d1d1d1",
+          "#eeeeee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "purpose": "Primary text and 2px section rules.",
+        "dark": "#e4ecea",
+        "cssVar": "--ink",
+        "canonical": "#12171e",
+        "oklch": "oklch(20.3% 0.016 256.8)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#24272a",
+          "#41454b",
+          "#61676f",
+          "#848a92",
+          "#aaaeb4",
+          "#ced1d6",
+          "#edeff1"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "purpose": "Secondary prose.",
+        "dark": "#b9c7c5",
+        "cssVar": "--ink-2",
+        "canonical": "#3a4648",
+        "oklch": "oklch(38.4% 0.016 208.8)",
+        "tonalRamp": [
+          "#090c0c",
+          "#222828",
+          "#3e4748",
+          "#5d696b",
+          "#808c8d",
+          "#a7b0b1",
+          "#ccd2d3",
+          "#ebeff0"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink 3",
+        "purpose": "Labels, captions, line numbers, grid numerals.",
+        "dark": "#8a9d9b",
+        "cssVar": "--ink-3",
+        "canonical": "#5b6a6b",
+        "oklch": "oklch(51.2% 0.018 201.5)",
+        "tonalRamp": [
+          "#090c0c",
+          "#222828",
+          "#3d4748",
+          "#5b696a",
+          "#7f8c8d",
+          "#a6b0b1",
+          "#cbd3d3",
+          "#ebeff0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "purpose": "Hairlines inside panels.",
+        "dark": "#2b3b3e",
+        "cssVar": "--rule",
+        "canonical": "#c7d3d1",
+        "oklch": "oklch(85.7% 0.013 185.0)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#232727",
+          "#404746",
+          "#5f6867",
+          "#828b8a",
+          "#a8b0ae",
+          "#cdd2d1",
+          "#ecefef"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Rule",
+        "purpose": "Panel edges, control borders.",
+        "dark": "#46605f",
+        "cssVar": "--rule-strong",
+        "canonical": "#8fa5a2",
+        "oklch": "oklch(70.4% 0.025 186.6)",
+        "tonalRamp": [
+          "#080c0c",
+          "#202827",
+          "#3b4846",
+          "#586b68",
+          "#7b8e8b",
+          "#a3b1af",
+          "#c9d3d2",
+          "#eaf0ef"
+        ]
+      },
+      "grid": {
+        "role": "neutral",
+        "displayName": "Timetable Grid",
+        "purpose": "Timetable column grid and lane hatch.",
+        "dark": "#1b2a2d",
+        "cssVar": "--grid",
+        "canonical": "#dfe7e5",
+        "oklch": "oklch(92.1% 0.009 179.6)",
+        "tonalRamp": [
+          "#0a0b0b",
+          "#242726",
+          "#424645",
+          "#616866",
+          "#848b89",
+          "#aaafae",
+          "#ced2d1",
+          "#edefee"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Teal Tint",
+        "purpose": "Hover and selection fill.",
+        "dark": "#16272a",
+        "cssVar": "--tint",
+        "canonical": "#e2ecea",
+        "oklch": "oklch(93.5% 0.011 182.9)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#242727",
+          "#414645",
+          "#606866",
+          "#838b8a",
+          "#a9afae",
+          "#ced2d1",
+          "#ecefee"
+        ]
+      },
+      "registrar-teal": {
+        "role": "primary",
+        "displayName": "Registrar Teal",
+        "purpose": "Rail, primary button, selected segment.",
+        "dark": "#0f3f45",
+        "cssVar": "--teal",
+        "canonical": "#12525a",
+        "oklch": "oklch(40.4% 0.062 207.4)",
+        "tonalRamp": [
+          "#040d0f",
+          "#132b2e",
+          "#264c51",
+          "#3a7077",
+          "#62939a",
+          "#91b6bb",
+          "#bdd6da",
+          "#e2f2f4"
+        ]
+      },
+      "registrar-teal-2": {
+        "role": "primary",
+        "displayName": "Registrar Teal 2",
+        "purpose": "Teal hover, links, hover borders, guilloche ink.",
+        "dark": "#1d5a61",
+        "cssVar": "--teal-2",
+        "canonical": "#1b6a73",
+        "oklch": "oklch(48.3% 0.074 206.3)",
+        "tonalRamp": [
+          "#020e0f",
+          "#0d2b2f",
+          "#1d4d53",
+          "#2d717a",
+          "#59949c",
+          "#8bb7bd",
+          "#bad7db",
+          "#e0f3f5"
+        ]
+      },
+      "on-teal": {
+        "role": "primary",
+        "displayName": "On-Teal",
+        "purpose": "Text on the rail.",
+        "dark": "#e2efed",
+        "cssVar": "--on-teal",
+        "canonical": "#e6f1f0",
+        "oklch": "oklch(95.0% 0.012 190.4)",
+        "tonalRamp": [
+          "#0a0c0b",
+          "#232727",
+          "#404646",
+          "#5f6867",
+          "#838b8a",
+          "#a9afaf",
+          "#cdd2d2",
+          "#ecefef"
+        ]
+      },
+      "on-teal-2": {
+        "role": "primary",
+        "displayName": "On-Teal 2",
+        "purpose": "Secondary text on the rail.",
+        "dark": "#9cc0bc",
+        "cssVar": "--on-teal-2",
+        "canonical": "#a9cbc8",
+        "oklch": "oklch(81.6% 0.037 189.9)",
+        "tonalRamp": [
+          "#070d0c",
+          "#1c2928",
+          "#354a48",
+          "#506d6a",
+          "#74908d",
+          "#9eb3b1",
+          "#c6d5d3",
+          "#e7f1f0"
+        ]
+      },
+      "signal-green": {
+        "role": "secondary",
+        "displayName": "Signal Green (SLM)",
+        "purpose": "SLM path, events, labels, PIDs.",
+        "dark": "#4cc283",
+        "cssVar": "--slm",
+        "canonical": "#23804f",
+        "oklch": "oklch(53.4% 0.115 155.6)",
+        "tonalRamp": [
+          "#020f06",
+          "#092e1a",
+          "#165232",
+          "#24784b",
+          "#539b6f",
+          "#88bc9a",
+          "#b8dbc3",
+          "#dff5e6"
+        ]
+      },
+      "signal-amber": {
+        "role": "secondary",
+        "displayName": "Signal Amber (QPLMS)",
+        "purpose": "QPLMS path, events, labels, PIDs.",
+        "dark": "#f0a63a",
+        "cssVar": "--plms",
+        "canonical": "#9c5a00",
+        "oklch": "oklch(53.2% 0.121 63.3)",
+        "tonalRamp": [
+          "#150800",
+          "#3a1f01",
+          "#643904",
+          "#92550a",
+          "#b57b41",
+          "#d1a47b",
+          "#ebcaae",
+          "#ffead8"
+        ]
+      },
+      "verdict-red": {
+        "role": "tertiary",
+        "displayName": "Verdict Red",
+        "purpose": "Failing results only.",
+        "dark": "#ff6b63",
+        "cssVar": "--fail",
+        "canonical": "#c42b2b",
+        "oklch": "oklch(53.8% 0.189 26.4)",
+        "tonalRamp": [
+          "#1c0202",
+          "#4a0b0b",
+          "#7e1a1a",
+          "#b52a29",
+          "#da5a52",
+          "#f18f85",
+          "#ffbdb4",
+          "#ffe2dc"
+        ]
+      },
+      "verdict-red-soft": {
+        "role": "tertiary",
+        "displayName": "Verdict Red Wash",
+        "purpose": "Failing rows and UNSUPPORTED lines.",
+        "dark": "rgba(255, 107, 99, 0.12)",
+        "cssVar": "--fail-soft",
+        "canonical": "rgba(196, 43, 43, 0.1)",
+        "tonalRamp": [
+          "#1c0202",
+          "#4a0b0b",
+          "#7e1a1a",
+          "#b52a29",
+          "#da5a52",
+          "#f18f85",
+          "#ffbdb4",
+          "#ffe2dc"
+        ]
+      },
+      "pass-green": {
+        "role": "tertiary",
+        "displayName": "Pass Green",
+        "purpose": "Passing results only.",
+        "dark": "#4cc283",
+        "cssVar": "--pass",
+        "canonical": "#1f7a4a",
+        "oklch": "oklch(51.5% 0.113 155.3)",
+        "tonalRamp": [
+          "#020f06",
+          "#0a2e1a",
+          "#185132",
+          "#27774b",
+          "#559b70",
+          "#89bc9a",
+          "#b8dbc3",
+          "#dff5e6"
+        ]
+      },
+      "caution-amber": {
+        "role": "tertiary",
+        "displayName": "Caution Amber",
+        "purpose": "CHANGED ledger lines and lint.",
+        "dark": "#f0a63a",
+        "cssVar": "--warn",
+        "canonical": "#9a5b00",
+        "oklch": "oklch(53.1% 0.119 65.1)",
+        "tonalRamp": [
+          "#140800",
+          "#391f02",
+          "#633a05",
+          "#90570b",
+          "#b37c42",
+          "#d0a47b",
+          "#eacbae",
+          "#feebd8"
+        ]
+      },
+      "caution-amber-soft": {
+        "role": "tertiary",
+        "displayName": "Caution Wash",
+        "purpose": "CHANGED line fill.",
+        "dark": "rgba(240, 166, 58, 0.14)",
+        "cssVar": "--warn-soft",
+        "canonical": "rgba(184, 107, 0, 0.12)",
+        "tonalRamp": [
+          "#160700",
+          "#3d1d00",
+          "#683700",
+          "#975200",
+          "#ba7834",
+          "#d5a273",
+          "#eec9a9",
+          "#ffead5"
+        ]
+      },
+      "no-verdict": {
+        "role": "tertiary",
+        "displayName": "No Verdict",
+        "purpose": "MISSING lamps and the UNVERIFIED stamp.",
+        "dark": "#8a9d9b",
+        "cssVar": "--none",
+        "canonical": "#5b6a6b",
+        "oklch": "oklch(51.2% 0.018 201.5)",
+        "tonalRamp": [
+          "#090c0c",
+          "#222828",
+          "#3d4748",
+          "#5b696a",
+          "#7f8c8d",
+          "#a6b0b1",
+          "#cbd3d3",
+          "#ebeff0"
+        ]
+      },
+      "focus-blue": {
+        "role": "neutral",
+        "displayName": "Focus Blue",
+        "purpose": "Focus outline and focused source line.",
+        "dark": "#6cc7e6",
+        "cssVar": "--focus",
+        "canonical": "#0e6c8a",
+        "oklch": "oklch(49.6% 0.092 226.5)",
+        "tonalRamp": [
+          "#010d13",
+          "#082b37",
+          "#154c60",
+          "#22708b",
+          "#5193ae",
+          "#87b6cb",
+          "#b6d7e5",
+          "#def2fc"
+        ]
+      }
+    },
+    "themes": {
+      "selector": ":root[data-theme=\"dark\"]",
+      "note": "Every colour token is remapped in dark; per-token dark values are under colorMeta.<token>.dark. Links in dark use #7fd0c8 (hard-coded, not tokenized)."
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Certificate Title",
+        "purpose": "The certificate title only; one per page."
+      },
+      "headline": {
+        "displayName": "Section Head",
+        "purpose": "Section heads under a 2px ink rule."
+      },
+      "title": {
+        "displayName": "Verdict Sentence",
+        "purpose": "The plain-language verdict sentence, max 75ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Prose and certificate values; tabular figures on globally."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Buttons, rows, nav links, tables, section descriptions."
+      },
+      "label": {
+        "displayName": "Form Label",
+        "purpose": "Uppercase tracked label naming the value directly beneath it."
+      },
+      "data": {
+        "displayName": "Certified Value",
+        "purpose": "Mono values: certificate no., operation, target, digests."
+      },
+      "code": {
+        "displayName": "Config Code",
+        "purpose": "Config panes with a 44px line-number gutter."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "The verdict word inside the rubber stamp; uppercase."
+      }
+    },
+    "shadows": [
+      {
+        "name": "certificate-lift",
+        "value": "0 1px 2px rgba(18, 23, 30, 0.06), 0 6px 18px -8px rgba(18, 23, 30, 0.18)",
+        "dark": "0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 22px -10px rgba(0, 0, 0, 0.6)",
+        "purpose": "The certificate head only."
+      }
+    ],
+    "textures": [
+      {
+        "name": "guilloche-security-tint",
+        "value": "Four interleaved sine polylines (0.6px stroke) in a 120x40 SVG, tiled at 120px 20px as a CSS mask over --teal-2 at 0.32 opacity",
+        "purpose": "Security tint band behind the verdict stamp in the certificate's seal cell."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single curve for state transitions and evidence motion."
+      },
+      {
+        "name": "state-fast",
+        "value": "150ms",
+        "purpose": "Button background and border transitions."
+      },
+      {
+        "name": "state-dim",
+        "value": "200ms",
+        "purpose": "Timetable path and event dimming when a check is selected."
+      },
+      {
+        "name": "stamp-land",
+        "value": "650ms ease, 120ms delay; scale 1.18 + blur 1.5px -> 0.97 -> 1 at rotate(-3.5deg)",
+        "purpose": "Stamp lands on render and re-strikes each time a replay reaches its last event (keyed on a strike counter)."
+      },
+      {
+        "name": "ring-press",
+        "value": "600ms ease; scale 1.8, opacity 0 -> scale 1, opacity 1",
+        "purpose": "A missed-event ring pressing in as the replay playhead reaches it."
+      },
+      {
+        "name": "replay-autoplay-delay",
+        "value": "500ms",
+        "purpose": "Report replays the trace once after open, unless still or reduced motion."
+      },
+      {
+        "name": "studio-progress",
+        "value": "spin 900ms linear infinite; shimmer 1.2s linear infinite; width 250ms linear",
+        "purpose": "Studio job step spinner, skeleton shimmer and progress fill only."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: all animation and transition durations 1ms, iteration 1; no auto-replay",
+        "purpose": "Accessibility."
+      },
+      {
+        "name": "still-mode",
+        "value": "#still URL hash adds .still to <html>: animation and transition none; no auto-replay",
+        "purpose": "Stable screenshots and capture."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "trace-stack",
+        "value": "1280px"
+      },
+      {
+        "name": "studio-workbench",
+        "value": "1100px"
+      },
+      {
+        "name": "certificate-stack",
+        "value": "980px"
+      },
+      {
+        "name": "studio-narrow",
+        "value": "900px"
+      },
+      {
+        "name": "report-compact",
+        "value": "720px"
+      },
+      {
+        "name": "certificate-2col",
+        "value": "640px"
+      },
+      {
+        "name": "checks-stack",
+        "value": "520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default ruled button: sheet face, strong rule border, 32px.",
+      "html": "<button class=\"ds-btn\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14\"/></svg>Download report</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 12px;border:1px solid var(--rule-strong);border-radius:4px;background:var(--sheet);color:var(--ink);font:600 0.8125rem var(--font-ui);cursor:pointer;transition:background 150ms cubic-bezier(0.16,1,0.3,1),border-color 150ms cubic-bezier(0.16,1,0.3,1)}.ds-btn:hover{background:var(--tint);border-color:var(--teal-2)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Registrar-teal action, one per view (Verify).",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 5.5v13l11-6.5z\"/></svg>Verify on target</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 12px;border:1px solid var(--teal);border-radius:4px;background:var(--teal);color:var(--on-teal);font:600 0.8125rem var(--font-ui);cursor:pointer;transition:background 150ms cubic-bezier(0.16,1,0.3,1)}.ds-btn-primary:hover{background:var(--teal-2);border-color:var(--teal-2)}.ds-btn-primary:active{transform:translateY(1px)}.ds-btn-primary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segmented-on",
+      "description": "Replay speed and view toggles; selected segment is registrar teal.",
+      "html": "<div class=\"ds-seg\"><button class=\"on\">1x</button><button>2x</button><button>4x</button></div>",
+      "css": ".ds-seg{display:inline-flex;border:1px solid var(--rule-strong);border-radius:4px;overflow:hidden}.ds-seg button{border:0;background:var(--sheet);color:var(--ink);padding:5px 10px;font:600 0.75rem var(--font-ui);cursor:pointer}.ds-seg button+button{border-left:1px solid var(--rule-strong)}.ds-seg button:hover{background:var(--tint)}.ds-seg button.on{background:var(--teal);color:var(--on-teal)}.ds-seg button:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Ruled field with a tracked uppercase label above.",
+      "html": "<label class=\"ds-field\"><span>Guest host</span><input type=\"text\" value=\"qnx-target.local\"></label>",
+      "css": ".ds-field{display:grid;gap:4px}.ds-field span{font:600 0.6875rem var(--font-ui);letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3)}.ds-field input{font:400 0.9375rem var(--font-ui);color:var(--ink);background:var(--sheet);border:1px solid var(--rule-strong);border-radius:4px;padding:6px 8px;min-height:32px}.ds-field input:hover{border-color:var(--teal-2)}.ds-field input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}"
+    },
+    {
+      "name": "Rail Navigation",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "Registrar-teal spine with brand mark, section links and current-section fill.",
+      "html": "<nav class=\"ds-rail\"><div class=\"ds-rail-brand\"><svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\"><path d=\"M4 9h24M4 16h24M4 23h24\" stroke=\"currentColor\" stroke-opacity=\".35\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M6 9l8 7 4-7 8 14\" stroke=\"currentColor\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><b>QShift</b></div><span class=\"ds-rail-label\">This report</span><a class=\"on\" href=\"#\">Verdict</a><a href=\"#\">Recovery trace</a><a href=\"#\">Conversion ledger</a><a href=\"#\">Evidence</a></nav>",
+      "css": ".ds-rail{display:grid;gap:2px;width:248px;padding:24px 16px;background:var(--teal);color:var(--on-teal);font-family:var(--font-ui)}.ds-rail-brand{display:flex;gap:10px;align-items:center;margin-bottom:22px}.ds-rail-brand b{font-size:1.1875rem;font-weight:800}.ds-rail-label{font:600 0.6875rem var(--font-ui);letter-spacing:0.08em;text-transform:uppercase;color:var(--on-teal-2);padding:0 8px 4px}.ds-rail a{display:block;padding:7px 8px;border-radius:4px;color:var(--on-teal);text-decoration:none;font-size:0.8125rem;font-weight:500}.ds-rail a:hover{background:color-mix(in srgb,var(--on-teal) 9%,transparent)}.ds-rail a.on{background:color-mix(in srgb,var(--on-teal) 16%,transparent);font-weight:700}.ds-rail a:focus-visible{outline:2px solid var(--on-teal);outline-offset:2px}"
+    },
+    {
+      "name": "Verdict Stamp",
+      "kind": "custom",
+      "refersTo": "stamp-fail",
+      "description": "Rotated double-ruled rubber stamp; lands on open and re-strikes when a replay completes.",
+      "html": "<div class=\"ds-stamp\"><span class=\"m\">Not equivalent</span><span class=\"s\">2 of 7 checks fail under QPLMS</span></div><div class=\"ds-stamp ds-stamp-ok\"><span class=\"m\">Equivalent</span><span class=\"s\">7 of 7 checks pass under both</span></div><div class=\"ds-stamp ds-stamp-un\"><span class=\"m\">Unverified</span><span class=\"s\">no target trace, no verdict</span></div>",
+      "css": ".ds-stamp{display:inline-grid;gap:6px;margin:16px;text-align:center;padding:12px 16px 10px;border:3px solid currentColor;outline:1px solid currentColor;outline-offset:3px;background:var(--sheet);color:var(--fail);transform:rotate(-3.5deg);max-width:260px;font-family:var(--font-ui);text-transform:uppercase;animation:ds-land 650ms cubic-bezier(0.16,1,0.3,1) 120ms backwards}.ds-stamp .m{font-size:1.375rem;font-weight:800;letter-spacing:0.06em;line-height:1.05}.ds-stamp .s{font-size:0.6875rem;font-weight:700;letter-spacing:0.08em}.ds-stamp-ok{color:var(--pass)}.ds-stamp-un{color:var(--none);border-style:dashed;outline-style:dashed}@keyframes ds-land{0%{transform:rotate(-3.5deg) scale(1.18);filter:blur(1.5px)}60%{transform:rotate(-3.5deg) scale(0.97);filter:blur(0)}100%{transform:rotate(-3.5deg) scale(1)}}@media (prefers-reduced-motion:reduce){.ds-stamp{animation:none}}"
+    },
+    {
+      "name": "Certificate Head",
+      "kind": "card",
+      "refersTo": "certificate-field",
+      "description": "Ruled form sheet of label-over-value fields with the seal cell and guilloche security tint.",
+      "html": "<header class=\"ds-cert\"><div class=\"ds-cert-title\">slm-config.xml <span>&rarr;</span> QPLMS</div><div class=\"ds-cert-fields\"><div><span>Certificate no.</span><b>QS-0042</b></div><div><span>Operation</span><b>kill(server)</b></div><div><span>Target</span><b>QNX 8.0 x86_64</b></div><div><span>Supervisors</span><b>slm &middot; plms</b></div></div><div class=\"ds-cert-seal\"><div class=\"ds-cert-stamp\">Not equivalent</div></div></header>",
+      "css": ".ds-cert{display:grid;grid-template-columns:minmax(0,1fr) 200px;grid-template-areas:'t s' 'f s';border:1px solid var(--rule-strong);background:var(--sheet);box-shadow:var(--shadow);font-family:var(--font-ui);color:var(--ink)}.ds-cert-title{grid-area:t;padding:16px 14px 14px;font-size:1.75rem;font-weight:700;letter-spacing:-0.01em;border-right:1px solid var(--rule-strong);border-bottom:1px solid var(--rule)}.ds-cert-title span{color:var(--ink-3);font-weight:400}.ds-cert-fields{grid-area:f;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-right:1px solid var(--rule-strong)}.ds-cert-fields div{display:grid;gap:3px;padding:10px 14px 11px;border-right:1px solid var(--rule)}.ds-cert-fields div:last-child{border-right:0}.ds-cert-fields span{font-size:0.6875rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3)}.ds-cert-fields b{font:600 0.875rem var(--font-data)}.ds-cert-seal{grid-area:s;display:grid;place-items:center;padding:24px 16px;position:relative;isolation:isolate}.ds-cert-seal::before{content:'';position:absolute;inset:0;z-index:-1;background-color:var(--teal-2);-webkit-mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cg fill='none' stroke='%23000' stroke-width='0.6'%3E%3Cpath d='M0 20 Q15 29 30 29 T60 20 T90 11 T120 20'/%3E%3Cpath d='M0 20 Q15 11 30 11 T60 20 T90 29 T120 20'/%3E%3Cpath d='M0 25 Q15 24 30 20 T60 15 T90 20 T120 25'/%3E%3Cpath d='M0 15 Q15 16 30 20 T60 25 T90 20 T120 15'/%3E%3C/g%3E%3C/svg%3E\") 0 0 / 120px 20px repeat;mask:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='40'%3E%3Cg fill='none' stroke='%23000' stroke-width='0.6'%3E%3Cpath d='M0 20 Q15 29 30 29 T60 20 T90 11 T120 20'/%3E%3Cpath d='M0 20 Q15 11 30 11 T60 20 T90 29 T120 20'/%3E%3Cpath d='M0 25 Q15 24 30 20 T60 15 T90 20 T120 25'/%3E%3Cpath d='M0 15 Q15 16 30 20 T60 25 T90 20 T120 15'/%3E%3C/g%3E%3C/svg%3E\") 0 0 / 120px 20px repeat;opacity:0.32}.ds-cert-stamp{padding:8px 12px;border:3px solid var(--fail);outline:1px solid var(--fail);outline-offset:3px;background:var(--sheet);color:var(--fail);font-weight:800;letter-spacing:0.06em;text-transform:uppercase;transform:rotate(-3.5deg)}"
+    },
+    {
+      "name": "Signal Lamp",
+      "kind": "custom",
+      "refersTo": "check-row-failing",
+      "description": "Drawn signal aspect plus word; status never rests on colour alone.",
+      "html": "<span class=\"ds-lamp pass\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"5.25\" class=\"h\"/><circle cx=\"6\" cy=\"6\" r=\"3.4\" class=\"d\"/></svg>PASS</span> <span class=\"ds-lamp fail\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"5.25\" class=\"h\"/><circle cx=\"6\" cy=\"6\" r=\"3.4\" class=\"d\"/></svg>FAIL</span> <span class=\"ds-lamp missing\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\"><circle cx=\"6\" cy=\"6\" r=\"5.25\" class=\"h\"/><circle cx=\"6\" cy=\"6\" r=\"3.4\" class=\"d\"/></svg>MISSING</span>",
+      "css": ".ds-lamp{display:inline-flex;align-items:center;gap:6px;margin-right:12px;font:700 0.6875rem var(--font-data);letter-spacing:0.03em;line-height:1.6}.ds-lamp .h{fill:var(--ink)}.ds-lamp .d{fill:var(--sheet)}.ds-lamp.pass{color:var(--pass)}.ds-lamp.pass .d{fill:var(--pass)}.ds-lamp.fail{color:var(--fail)}.ds-lamp.fail .d{fill:var(--fail)}.ds-lamp.missing{color:var(--none)}.ds-lamp.missing .d{fill:none;stroke:var(--none);stroke-width:1}"
+    },
+    {
+      "name": "Timetable Gap Ring",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Two train paths on one station; a missed QPLMS event is a dashed red ring with a cross and a tag.",
+      "html": "<svg class=\"ds-tt\" viewBox=\"0 0 320 110\" width=\"320\" height=\"110\"><line x1=\"60\" x2=\"310\" y1=\"55\" y2=\"55\" class=\"st\"/><text x=\"52\" y=\"59\" class=\"nm\">server</text><polyline points=\"80,45 140,45 200,45 260,45\" class=\"r slm\"/><polyline points=\"80,65 140,65 260,65\" class=\"r plms\"/><circle cx=\"80\" cy=\"45\" r=\"5.5\" class=\"e slm\"/><circle cx=\"80\" cy=\"65\" r=\"5.5\" class=\"e plms\"/><circle cx=\"200\" cy=\"45\" r=\"5.5\" class=\"e slm\"/><circle cx=\"200\" cy=\"65\" r=\"9\" class=\"ring\"/><line x1=\"196\" y1=\"61\" x2=\"204\" y2=\"69\" class=\"x\"/><line x1=\"204\" y1=\"61\" x2=\"196\" y2=\"69\" class=\"x\"/><line x1=\"140\" x2=\"140\" y1=\"20\" y2=\"100\" class=\"mk\"/><rect x=\"162\" y=\"81\" width=\"76\" height=\"17\" rx=\"2\" class=\"tag\"/><text x=\"200\" y=\"93\" class=\"tt\">O3 no START</text></svg>",
+      "css": ".ds-tt{background:var(--sheet);border:1px solid var(--rule);border-radius:4px;font-family:var(--font-ui)}.ds-tt .st{stroke:var(--rule);stroke-dasharray:2 3}.ds-tt .nm{font-size:14px;font-weight:700;fill:var(--ink);text-anchor:end}.ds-tt .r{fill:none;stroke-width:2.25;stroke-linecap:round;stroke-linejoin:round}.ds-tt .r.slm{stroke:var(--slm)}.ds-tt .r.plms{stroke:var(--plms);stroke-dasharray:7 4}.ds-tt .e{stroke:var(--sheet);stroke-width:2}.ds-tt .e.slm{fill:var(--slm)}.ds-tt .e.plms{fill:var(--plms)}.ds-tt .ring{fill:var(--fail-soft);stroke:var(--fail);stroke-width:1.75;stroke-dasharray:3 2.5;transform-box:fill-box;transform-origin:center;animation:ds-press 600ms cubic-bezier(0.16,1,0.3,1) both}.ds-tt .x{stroke:var(--fail);stroke-width:1.75;stroke-linecap:round}.ds-tt .mk{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}.ds-tt .tag{fill:var(--sheet);stroke:var(--fail)}.ds-tt .tt{fill:var(--fail);font-size:11px;font-weight:700;text-anchor:middle}@keyframes ds-press{from{transform:scale(1.8);opacity:0}to{transform:scale(1);opacity:1}}@media (prefers-reduced-motion:reduce){.ds-tt .ring{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Certificate and its Timetable",
+    "overview": "QShift issues every verify run as a printed test certificate, and proves it with a railway graphical timetable. The certificate supplies the paper: cool off-white ground, ruled hairline fields, tabular monospace values, a guilloche security tint behind the seal, and a rectangular rubber-stamp verdict that never leaves the page. The timetable supplies the evidence: components are stations, each supervisor's recovery is a train path across shared event time, and a missed event is drawn as a ringed gap on the path that should have made it.\n\nStructure belongs to registrar teal. It owns the left rail, the selected state of segmented controls, the primary button and the seal's security tint. Colour carries meaning everywhere else and nowhere decoratively: signal green is the SLM path, signal amber is the QPLMS path, verdict red and pass green appear only for results. Density is that of an engineering document: 12 to 16px cell padding, hairline rules between every field, and numbers set in JetBrains Mono with tabular figures so columns of PIDs and digests align.\n\nThe surface is flat paper. Depth comes from ruled borders and tonal fills (sheet on paper, tint on hover), with one soft shadow lifting the certificate head. The system refuses the CI-dashboard default of rounded cards, pills and a red banner: corners stay at 4px or square, status is a drawn signal lamp plus its word, and the verdict is a stamp, not a toast.",
+    "keyCharacteristics": [
+      "Ruled hairline fields (1px `rule`, 1px `rule-strong` at panel edges, 2px `ink` above every section head).",
+      "Registrar-teal rail as the only large colour field; everything else is paper and ink.",
+      "Two signal colours bound to the two supervisors, never swapped, never reused for status.",
+      "Verdict as a rotated double-ruled rubber stamp that lands with the replay and re-strikes when it completes.",
+      "Status always as shape plus word (lamp disc, ring, cross, dashed outline), never colour alone.",
+      "Every value in tabular monospace; every label in small tracked uppercase, as on a printed form.",
+      "Full light and dark themes on one token set, plus `#still` and reduced-motion paths that remove all motion."
+    ],
+    "rules": [
+      {
+        "name": "The Two Trains Rule",
+        "body": "In the timetable and its legend, green is always SLM and amber is always QPLMS: paths, events, track labels and PIDs. Pass green and caution amber sit on the same hues (identical in dark), so a result is never told by hue alone; it always carries its lamp, ring or word.",
+        "section": "colors"
+      },
+      {
+        "name": "The Results-Only Rule",
+        "body": "Verdict red and pass green appear only where a check result is being reported. No decorative red, no green success chrome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Teal Owns Structure Rule",
+        "body": "Registrar teal is the one large colour field (the rail) and the one selected-state fill. It never marks a result.",
+        "section": "colors"
+      },
+      {
+        "name": "The Form Field Rule",
+        "body": "Every certified value is mono and every label is small tracked uppercase in Ink 3. If a number can be compared, it is tabular.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Sheet Rule",
+        "body": "Only the certificate head floats. Every other panel is a ruled sheet sitting flat on paper.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** set panels as sheet (#fbfcfb) on paper (#f5f7f6), bounded by 1px rules, and head each section with a 2px ink rule.",
+      "**Do** keep green for SLM and amber for QPLMS in every path, label, PID and legend.",
+      "**Do** pair every status colour with a shape and a word: lamp disc plus PASS/FAIL/MISSING, ring plus cross, dashed outline for unverified.",
+      "**Do** set certified values in JetBrains Mono with tabular figures and label them in 0.6875rem tracked uppercase Ink 3.",
+      "**Do** keep the verdict stamp on the page at all times; motion may re-strike it but never hide it.",
+      "**Do** honour `#still` and `prefers-reduced-motion` for every new animation, and use `--ease` for state transitions.",
+      "**Do** define every new colour in both the light and dark token blocks of `theme.css`."
+    ],
+    "donts": [
+      "**Don't** build cards, pills or a red alert banner; the verdict is the stamp and results live in ruled rows.",
+      "**Don't** use radii above 4px or any pill shape.",
+      "**Don't** add shadows to panels other than the certificate head.",
+      "**Don't** use verdict red or pass green for anything that is not a check result, or teal to signal a result.",
+      "**Don't** use colour as the only carrier of status.",
+      "**Don't** use glyph or emoji icons; icons come from the single authored stroke family (24px grid, 1.75 stroke, round joins)."
+    ]
+  }
+}

@@ -179,6 +179,8 @@ The method "may utilize expert panels, peer review, **automated AI-driven analys
 
 ## Part G. What this means for our entry (PM verdict)
 
+> **Superseded on 13 Dec, evening:** after the competitor scan, the recommendation changed to an SLM → QPLMS migration assistant. See [04-ideas.md](04-ideas.md). The rubric analysis below still applies.
+
 **Current asset:** QNX SLM Readiness Review. It is a Windows Python CLI that compares two QNX 8.0 SLM XML revisions and flags a lost pathname wait even when the dependency edges are unchanged. It has 12 tests and a PASS → REGRESSION → PASS demo. The open pivot under investigation is QPLMS recovery migration review (`docs/selection-evidence.md`).
 
 **Scored honestly against the rubric today** (0–5 per criterion, my judgment from the evidence above):
