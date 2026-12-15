@@ -49,7 +49,8 @@ def list_examples() -> list[dict]:
     out = []
     if not EXAMPLES_DIR.is_dir():
         return out
-    for d in sorted(p for p in EXAMPLES_DIR.iterdir() if (p / "slm.xml").is_file()):
+    # session-client first: it is the example the demo and the codelab start from
+    for d in sorted((p for p in EXAMPLES_DIR.iterdir() if (p / "slm.xml").is_file()), key=lambda p: (p.name != "session-client", p.name)):
         out.append({"id": d.name, "name": d.name.replace("-", " "),
                     "description": _example_text(d / "README.md"),
                     "slm": (d / "slm.xml").read_text(encoding="utf-8")})
@@ -117,6 +118,33 @@ class Runs:
     def run_id(d: Path) -> str:
         return re.sub(r"[^A-Za-z0-9_.-]+", "~", f"{d.parent.name}~{d.name}")
 
+    # Friendly names for the recorded bundles that ship in evidence/, so the run list reads as a story.
+    _NAMES = {
+        "real-mutated": "Session client, migration mistake",
+        "real-baseline": "Session client, as generated",
+        "real-kill-baseline": "Session client, crash (kill -9)",
+        "real-pathname-chain-mutated": "Pathname chain, migration mistake",
+        "real-pathname-chain-baseline": "Pathname chain, as generated",
+        "real-repair-backoff-mutated": "Repair backoff, repair set to NONE",
+        "real-repair-backoff-baseline": "Repair backoff, as generated",
+    }
+
+    @classmethod
+    def _friendly(cls, d: Path) -> str:
+        if d.name in cls._NAMES:
+            return cls._NAMES[d.name]
+        m = re.fullmatch(r"timed-(baseline|mutated)-(\d+)", d.name)
+        if m:
+            return f"Session client, {'as generated' if m.group(1) == 'baseline' else 'migration mistake'} (repeat {m.group(2)})"
+        return d.name
+
+    @classmethod
+    def _group(cls, d: Path) -> int:
+        """Your own Studio and agent runs first, then the recorded bundles, then the repeat runs."""
+        if d.name in cls._NAMES:
+            return 1
+        return 2 if d.name.startswith("timed-") else 0
+
     def _summary(self, d: Path) -> dict:
         run = json.loads((d / "run.json").read_text(encoding="utf-8"))
         label = {}
@@ -125,7 +153,7 @@ class Runs:
         m = self.model(d)
         v = m.get("verdict") or {}
         return {"id": self.run_id(d), "path": str(d), "created": run.get("created"),
-                "source": label.get("source") or m["source"]["name"], "label": label.get("label") or d.name,
+                "source": label.get("source") or m["source"]["name"], "label": label.get("label") or self._friendly(d), "group": self._group(d),
                 "equivalent": v.get("equivalent"), "synthetic": bool(run.get("synthetic")),
                 "failing": [f["id"] for f in m["headline"]["failing"]],
                 "target": (run.get("guest") or {}).get("uname")}
@@ -137,7 +165,9 @@ class Runs:
                 out.append(self._summary(d))
             except (OSError, ValueError, KeyError, SlmError):
                 continue
+        order = list(self._NAMES)
         out.sort(key=lambda r: r.get("created") or "", reverse=True)
+        out.sort(key=lambda r: (r.get("group", 0), order.index(Path(r["path"]).name) if Path(r["path"]).name in order else 0))
         return out
 
     def find(self, run_id: str) -> Path:

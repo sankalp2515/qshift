@@ -2,6 +2,8 @@
 
 15 December 2026 · Developer Tooling & Host Tools · Target cut 2:42
 
+For recording, use the [reviewed production handoff](codex-demo-production-handoff.md). It contains frame-checked video references, the current report controls, and a capture check for the published and staged evidence sets.
+
 ## The story to record
 
 **Both configs started on QNX. After restart, only one recovered the client.**

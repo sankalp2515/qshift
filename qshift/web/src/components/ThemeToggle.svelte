@@ -10,9 +10,9 @@
     if (h) return h[1] as Mode;
     try {
       const v = localStorage.getItem(KEY);
-      return v === "light" || v === "dark" ? v : "auto";
+      return v === "auto" || v === "dark" ? v : "light";
     } catch {
-      return "auto";
+      return "light";
     }
   }
 
@@ -25,7 +25,7 @@
     apply();
     mq.addEventListener("change", apply);
     try {
-      if (mode === "auto") localStorage.removeItem(KEY);
+      if (mode === "light") localStorage.removeItem(KEY);
       else localStorage.setItem(KEY, mode);
     } catch {
       /* storage may be unavailable for file:// pages */
@@ -33,7 +33,7 @@
     return () => mq.removeEventListener("change", apply);
   });
 
-  const next: Record<Mode, Mode> = { auto: "light", light: "dark", dark: "auto" };
+  const next: Record<Mode, Mode> = { light: "dark", dark: "auto", auto: "light" };
   const label: Record<Mode, string> = { auto: "Theme: system", light: "Theme: light", dark: "Theme: dark" };
 </script>
 

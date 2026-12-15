@@ -30,14 +30,14 @@
   --grid: #e3e5e7;
   --tint: #eceef0;
 
-  /* rail */
-  --teal: #18191b;
-  --teal-ink: #0f1011;
-  --teal-2: #2a2c30;
-  --on-teal: #eff0f1;
-  --on-teal-2: #a3a6ab;
-  --on-teal-ok: #eff0f1;
-  --on-teal-bad: #ff6a45;
+  /* rail: light, a step darker than the page */
+  --teal: #e9ebee;
+  --teal-ink: #dfe2e6;
+  --teal-2: #d3d7dc;
+  --on-teal: #18191b;
+  --on-teal-2: #55585d;
+  --on-teal-ok: #18191b;
+  --on-teal-bad: #c8340d;
   --link: #18191b;
 
   /* supervisors: SLM in ink, QPLMS in the fault orange */

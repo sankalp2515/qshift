@@ -335,7 +335,7 @@
               {/each}
             </ol>
             <p class="counts">
-              Mapping: <strong class="ok">{conv.counts.EXACT} exact</strong> · <strong class="chg">{conv.counts.CHANGED} changed</strong> · <strong class="bad">{conv.counts.UNSUPPORTED} unsupported</strong>
+              Mapping: <strong class="ok">{conv.counts.EXACT} exact</strong> · <strong class="chg">{conv.counts.CHANGED} changed</strong> · <strong class:bad={conv.counts.UNSUPPORTED > 0}>{conv.counts.UNSUPPORTED} unsupported</strong>
               {#if conv.lint.length} · {conv.lint.length} QPLMS behaviour {conv.lint.length === 1 ? "note" : "notes"}{/if}
             </p>
           </section>
@@ -527,6 +527,7 @@
   .ed {
     display: grid;
     grid-template-rows: auto minmax(360px, 52vh) auto;
+    align-content: start;
     gap: var(--s2);
     min-width: 0;
   }
@@ -561,6 +562,9 @@
     flex-wrap: wrap;
     gap: var(--s2);
     align-items: center;
+  }
+  .mistakes .lbl {
+    flex-basis: 100%;
   }
   .note {
     flex-basis: 100%;
