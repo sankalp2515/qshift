@@ -93,5 +93,19 @@ class ReportPageTest(unittest.TestCase):
         self.assertEqual([o["id"] for o in data["obligations"] if o["plms"] == "FAIL"], ["O4", "O5", "O6"])
 
 
+class RecoveryTimeTest(unittest.TestCase):
+    """Recovery time is information only: marker to the last START after it, from events.tsv."""
+
+    def test_kill_baseline_times_match_the_trace(self):
+        kill = ROOT / "evidence" / "real-kill-baseline"
+        self.assertEqual(model.recovery_ms(model.read_events(kill / "slm" / "events.tsv")), 1386.3)
+        self.assertEqual(model.recovery_ms(model.read_events(kill / "plms" / "events.tsv")), 1306.6)
+
+    def test_no_start_after_the_operation_gives_none(self):
+        dead = ROOT / "evidence" / "real-repair-backoff-mutated" / "plms" / "events.tsv"
+        self.assertIsNone(model.recovery_ms(model.read_events(dead)))
+        self.assertIsNone(model.recovery_ms([]))
+
+
 if __name__ == "__main__":
     unittest.main()

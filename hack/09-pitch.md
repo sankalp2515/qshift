@@ -28,7 +28,7 @@ Rubric mapping: Tech (both supervisors driven on QNX 8.0, 1:00–2:00), Design (
 | "launch… boot script, shell script, slm … to plms" | [migration guide](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_migration_guide.html) | public, verified 13 Dec |
 | Royalty backlog > $1.2B | finviz copy of the BlackBerry release, 20 Oct 2026 | public; use only if needed |
 
-Banned claims: anything about SLM's certification; latency or timing numbers; customer adoption; "found a bug in QNX".
+Banned claims: anything about SLM's certification; latency guarantees or performance comparisons; customer adoption; "found a bug in QNX". Allowed (15 Dec): the measured recovery times from `events.tsv`, always labelled "VirtualBox guest, information only" (kill: SLM 1386.3 ms, QPLMS 1306.6 ms to client back; repair backoff: 2218.7 ms and 2078.3 ms to server back).
 
 ## Deck
 `hack/deck/QShift-pitch.pptx` (8 slides), built from this file.

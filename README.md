@@ -1,41 +1,121 @@
-# QNX SLM Readiness Review
+<div align="center">
 
-Catch a lost QNX 8.0 startup readiness wait before merging a configuration change.
+# QShift
 
-## What the hackathon wants
+**Move a QNX 8.0 system from SLM to QPLMS, and prove on real QNX that it still recovers the same way.**
 
-Build working software that runs on QNX 8.0 or helps developers build, test, analyze, or manage software for it. We are entering **Developer Tooling & Host Tools**. Our tool runs on Windows and analyzes QNX 8.0 System Launch and Monitor (SLM) configuration. The organizer accepts host tools with demonstrable QNX-specific functionality. [Official rules](https://qnx.devpost.com/rules)
+[![Tests](https://github.com/sankalp2515/qshift/actions/workflows/test.yml/badge.svg)](https://github.com/sankalp2515/qshift/actions/workflows/test.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-18191b.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-18191b.svg)
+![QNX SDP 8.0](https://img.shields.io/badge/QNX%20SDP-8.0-ff4a1f.svg)
 
-Our example is a display that depends on a status service, which depends on a sensor service. The revised configuration keeps both dependencies but removes the wait for the sensor's device path. The tool shows the broken requirement, both dependency links, and the line where the wait changed. A corrected configuration passes the same check. [QNX 8.0 SLM reference](https://qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html)
+[**Live site**](https://sankalp2515.github.io/qshift/) ·
+[**Open a real report**](https://sankalp2515.github.io/qshift/reports/mutated.html) ·
+[**Codelab**](qshift/docs/codelab/qshift-slm-to-qplms.md) ·
+[**Where QNX is used**](qshift/README.md#where-qnx-is-used)
 
-## Run the starter
+<img src="qshift/docs/img/landing-hero.jpg" alt="QShift: the recovery trace of a real QNX 8.0 run, where QPLMS never stops or relaunches the client after the server restarts" width="900">
 
-From the repository root on Windows with Python 3.9 or newer and PowerShell:
+</div>
 
-```powershell
-./demo.ps1
-python qnx-hackathon/prototype/test_review.py
+## The problem
+
+QNX has deprecated HAF and HAM in favour of **QPLMS**, its safety-certified process launcher, and its [migration guide](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_migration_guide.html) moves process launch from SLM to `plms`. Teams will rewrite their startup configs by hand.
+
+The dangerous mistakes don't break startup. They break **recovery**. Write `stateless` where SLM meant `session`, and the system boots cleanly. After the server restarts, the client keeps its old process and its dead session. Nothing crashes, and the fault turns up on the bench or in the vehicle.
+
+## What QShift does
+
+- **Converts** an SLM config to QPLMS. Every generated line is tied to its SLM source and marked EXACT, CHANGED or UNSUPPORTED, with the QNX doc page for that rule.
+- **Derives recovery checks from SLM alone.** It works out who must be stopped and who must be relaunched after whom, and whose PID must survive. The converter never grades its own output.
+- **Runs both supervisors on a real QNX 8.0 target.** The same probe processes run under `slm` and then under `plms`. QShift restarts a component or crashes it with `kill -9`, and checks every obligation against what QNX recorded.
+- **Gives a verdict you can gate on.** EQUIVALENT exits 0, NOT EQUIVALENT exits 2, UNVERIFIED exits 3.
+- **Writes a report you can attach to a review.** It is one self-contained HTML file: both traces on one axis, every check linked to its trace line, the SLM and QPLMS configs side by side, and SHA-256 digests for the evidence.
+- **Lets AI agents repair a migration safely.** `qshift mcp` gives Claude Code or Codex tools to convert, diagnose and verify. Only a run on QNX can say EQUIVALENT.
+
+<div align="center">
+<img src="qshift/docs/img/report-window.jpg" alt="The QShift report: seven recorded runs, and the open run failing checks O4, O5 and O6 under QPLMS" width="900">
+</div>
+
+## Try it in one minute, without QNX
+
+Seven runs recorded on a QNX 8.0 guest ship with the repository. Replaying them needs only Python 3.10 or newer:
+
+```sh
+git clone https://github.com/sankalp2515/qshift.git
+cd qshift/qshift
+python -m qshift verify examples/session-client/slm.xml --replay evidence/real-mutated --report report.html
+# NOT EQUIVALENT: after restart(server), QPLMS kept client's old process (O4, O5, O6 fail). Exit code 2.
+python -m qshift studio
+# the local workbench, in your browser
 ```
 
-The demo verifies **PASS → REGRESSION → PASS** and prints each tool exit code. The test suite covers 12 cases. Python's standard library is the toolchain. The demo uses original QNX 8.0 SLM sample configurations and runs on the Windows host without an SDK. See the [CLI instructions](qnx-hackathon/prototype/README.md) for the raw commands, JSON output, and supported configuration subset.
+With your own QNX 8.0 guest (setup in [`qshift/guest/README.md`](qshift/guest/README.md)):
 
-The fixture uses placeholder executables. A passing result establishes that the configuration satisfies the declared pathname rule. Device readiness and actual launch behavior require target evidence.
+```sh
+python -m qshift verify examples/session-client/slm.xml --guest qshift-qnx --report report.html
+python -m qshift verify examples/session-client/slm.xml --guest qshift-qnx --op kill
+```
 
-## Skills that help us score
+## How it works
 
-Judges first screen for a viable project with meaningful QNX use. The four scored criteria then carry equal weight. [Official judging criteria](https://qnx.devpost.com/rules)
+```mermaid
+flowchart LR
+  A[SLM config] --> B[convert<br/>rules.json + QNX docs]
+  A --> C[obligations<br/>from SLM semantics only]
+  B --> D[QPLMS config]
+  A --> E[(QNX 8.0 target)]
+  D --> E
+  E -->|slm trace| F[verdict]
+  E -->|plms trace| F
+  C --> F
+  F --> G[report.html · exit 0 / 2 / 3]
+```
 
-| Criterion | Skill to practice on this project |
-| --- | --- |
-| Technical implementation | Read QNX SLM XML. Explain the difference between a dependency and a pathname wait. Use Python, tests and exit codes to make the review reliable. |
-| Design | Make the failing line, affected service and repair easy to understand from one screen. Run the demo from a clean checkout. |
-| Potential impact | Explain who reviews these changes and what they can catch before a bench test. Ask a QNX maintainer to sanity-check the workflow if available. |
-| Innovation and AI creativity | Show why an unchanged dependency graph can still hide a readiness regression. The official requirements do not mandate an AI feature. |
+The oracle is independent of the translator. If the converter is wrong, the checks still come from the original SLM config, and the target run shows the difference.
 
-If you are new to QNX, start by running the demo and comparing the two XML files. Then explain to a teammate why the display is affected by a change in the sensor service. This host workflow needs Python and PowerShell skills. Native C/C++, cross-compilation and target debugging become useful for optional QNX target validation. [Organizer resources](https://qnx.devpost.com/resources)
+## Proven on QNX 8.0
 
-## Submission
+| Run | Operation | Result |
+|---|---|---|
+| [Session client, as generated](https://sankalp2515.github.io/qshift/reports/baseline.html) | `restart(server)` | EQUIVALENT, 7 of 7 |
+| [Session client, one-word mistake](https://sankalp2515.github.io/qshift/reports/mutated.html) | `restart(server)` | NOT EQUIVALENT, O4 O5 O6 |
+| [Session client, crash](https://sankalp2515.github.io/qshift/reports/kill-baseline.html) | `kill -9` server | EQUIVALENT, 7 of 7 |
+| [Pathname chain, as generated](https://sankalp2515.github.io/qshift/reports/pathname-chain-baseline.html) | `restart(driver)` | EQUIVALENT, 9 of 9 |
+| [Pathname chain, one-word mistake](https://sankalp2515.github.io/qshift/reports/pathname-chain-mutated.html) | `restart(driver)` | NOT EQUIVALENT, O4 to O9 |
+| [Repair backoff, as generated](https://sankalp2515.github.io/qshift/reports/repair-backoff-baseline.html) | `kill -9` server | EQUIVALENT, 7 of 7 |
+| [Repair backoff, repair set to NONE](https://sankalp2515.github.io/qshift/reports/repair-backoff-mutated.html) | `kill -9` server | NOT EQUIVALENT, O3 to O6 |
 
-**Deadline: 16 December 2026 at 12:30 a.m. IST** (15 December at 2:00 p.m. EST). The [submission checklist](SUBMISSION.md) includes the official deliverables, a Devpost description draft and a recording plan.
+Each run records the guest's `uname` (`QNX qshift 8.0.0 x86pc x86_64`), the SDP package versions (`qplms` 2.0.1.00009, `base.slm` 0.0.1.00135) and a SHA-256 for every captured file. A replay re-checks every digest.
 
-The [team playbook](docs/hackathon-playbook.md) records the problem selection, product and engineering gates, historical winner evidence, and the current decision on scope.
+**QNX tools driven:** `slm`, `slmctl`, `plms` (dry run and launch), `plmsctrl`, `pidin`, `slog2info`, `kill -9`. The probe's timestamps come from `clock_gettime(CLOCK_MONOTONIC)` in [`qshift/fixture/qts.c`](qshift/fixture/qts.c), built with `qcc`. The full list, with every file and function, is in [Where QNX is used](qshift/README.md#where-qnx-is-used).
+
+## AI agents: the agent proposes, QNX decides
+
+```sh
+cd qshift && python -m qshift mcp --guest qshift-qnx   # MCP over stdio; .mcp.json registers it for Claude Code
+```
+
+The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift_runs` and `qshift_verify`. No tool lets an agent state a verdict. Each config an agent submits is stored with its rationale, and the report names the agent as the author. [`qshift/scripts/agent-demo/`](qshift/scripts/agent-demo) holds the transcript of a real Claude Code run. It found the two swapped dependency lines (SLM lines 10 and 16), fixed only those, re-verified on the guest, and refused to claim success while the verdict was not EQUIVALENT.
+
+## Repository
+
+| Path | What it is |
+|---|---|
+| [`qshift/`](qshift/README.md) | The tool: CLI, report, Studio, MCP server, QNX fixture, tests |
+| [`qshift/evidence/`](qshift/evidence/README.md) | The seven recorded QNX 8.0 runs |
+| [`qshift/site/`](qshift/site) | The landing page and one report per run (GitHub Pages) |
+| [`qshift/docs/codelab/`](qshift/docs/codelab/qshift-slm-to-qplms.md) | A step-by-step codelab |
+| `hack/` | Our hackathon working notes: research, decisions, pitch |
+| `docs/`, `experiments/`, `qnx-hackathon/` | Earlier exploration before QShift; not part of the submission |
+
+## Limits, said plainly
+
+- Probe processes stand in for real services. The supervisors, the kernel and the PIDs are real QNX.
+- Recovery times come from the QNX monotonic clock and are shown for information. The verdict rests on order, PIDs and liveness. A virtual machine isn't a latency bound.
+- The report is migration regression evidence, not a safety-certification artefact.
+- SLM's default dependency state is undocumented. QShift assumes `session`, flags it in the ledger, and the target run shows the truth.
+
+## License
+
+[MIT](LICENSE) © 2026 Sankalp Wanjari. Built for the QNX Global Hackathon 2026, Developer Tooling & Host Tools. QNX, QPLMS and SLM are names of their owner.

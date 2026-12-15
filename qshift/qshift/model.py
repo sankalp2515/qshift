@@ -76,6 +76,15 @@ def integrity(evidence_dir: Path, run: dict) -> dict:
             "mismatched": mismatched, "missing": missing}
 
 
+def recovery_ms(events: list[dict]) -> float | None:
+    """Milliseconds from the operation marker to the last START after it (information only)."""
+    marker = next((e for e in events if e["kind"] == "MARKER"), None)
+    if marker is None or marker["t"] is None:
+        return None
+    after = [e["t"] for e in events[events.index(marker) + 1:] if e["kind"] == "START" and e["t"] is not None]
+    return round(max(after) - marker["t"], 1) if after else None
+
+
 def _trace(evidence_dir: Path, side: str) -> dict | None:
     base = evidence_dir / side
     if not base.is_dir():
@@ -92,6 +101,7 @@ def _trace(evidence_dir: Path, side: str) -> dict | None:
     events = read_events(base / "events.tsv")
     return {"side": side, "name": SIDE_NAMES[side], "events": events,
             "timed": bool(events) and all(e["t"] is not None for e in events),
+            "recovery_ms": recovery_ms(events),
             "liveness": read_liveness(base / "liveness.txt"), "files": files, "truncated": truncated}
 
 
@@ -157,7 +167,7 @@ def build(system: System, *, slm_text: str, source_name: str, verdict: dict | No
     operation = operation or {"op": "restart", "target": "server"}
     generated_cfg, ledger = emit.convert(system)
     obligations = obl.derive(system, operation)
-    run, traces, check = {}, {}, None
+    run, traces, check, provenance = {}, {}, None, None
     if evidence_dir is not None:
         evidence_dir = Path(evidence_dir)
         run_path = evidence_dir / "run.json"
@@ -167,6 +177,9 @@ def build(system: System, *, slm_text: str, source_name: str, verdict: dict | No
         for side in SIDES:
             traces[side] = _trace(evidence_dir, side)
         check = integrity(evidence_dir, run)
+        agent_path = evidence_dir / "agent.json"
+        if agent_path.is_file():  # config proposed by an AI agent through `qshift mcp`
+            provenance = json.loads(agent_path.read_text(encoding="utf-8"))
         if plms_text is None and traces.get("plms") and CONFIG_FILES["plms"] in traces["plms"]["files"]:
             plms_text = traces["plms"]["files"][CONFIG_FILES["plms"]]
     counts = emit.summary(ledger)
@@ -190,6 +203,7 @@ def build(system: System, *, slm_text: str, source_name: str, verdict: dict | No
         "traces": traces or None,
         "integrity": check,
         "evidence": str(evidence_dir) if evidence_dir is not None else None,
+        "provenance": provenance,
     }
 
 

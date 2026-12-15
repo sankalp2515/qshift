@@ -6,3 +6,8 @@ __pycache__/
 # QShift scratch output
 qshift/demo-out/
 qshift/.impeccable/review-*.html
+
+# Design-check scratch output
+qshift/site/shots/
+qshift/site/.taste-skill/
+**/.taste-skill/

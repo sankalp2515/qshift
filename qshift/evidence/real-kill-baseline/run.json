@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-14T21:47:59.759005+00:00",
+  "files": {
+    "plms/after.txt": "75a2d1331e65883c88cd626459e86b0f1b35bccf09d0007d272c30d7a7510e2a",
+    "plms/before.txt": "ad66834159b222378bfee3b0fce99e399ad0304aef96c01ff91438cd16b42e4e",
+    "plms/config.cfg": "32addaa21cd6a098aacd4c4ecc0985a1e374a72b998bdeb6ba1a974f7ee31678",
+    "plms/ctl.log": "06774c338237c45fdf2440987b681d965d2fbbc749a2af8bafc00fd5ec121242",
+    "plms/events.tsv": "64b58a4c19eca180b3036efda8341b1b534b38774c031340d8b8cf9815a1285c",
+    "plms/liveness.txt": "013f66849fa6123cf63e89237558cbedc4a126f9292b92155d795e92aec4f950",
+    "plms/slog2.txt": "c665f2cb0b69ce49a6a4ba60b5d0d4e58ddcfd6c6a10dd3be8d8752f56f87e8d",
+    "slm/after.txt": "1a4dc54e143b8ca704e71c73c4a3e2e3c199fef0dd5cb438e6f7f88aea9c182d",
+    "slm/before.txt": "1a4dc54e143b8ca704e71c73c4a3e2e3c199fef0dd5cb438e6f7f88aea9c182d",
+    "slm/config.xml": "b6b4e5bd33df5e558d5a6f79b9d78c7d43394476c4050ff7cc0ec5c04018a67b",
+    "slm/ctl.log": "483bd463d62903fd13f2f42cf6f8c684e440a238fc284f37994f3f046f9a5939",
+    "slm/events.tsv": "7b543bd3528c834a868db6aa2ac1d46e23add098874fb59148d9310c53b86936",
+    "slm/liveness.txt": "04777c3cb26633cde94b7bea520c5e537d335b35542dd3bb50899226f0a7ab03",
+    "slm/slog2.txt": "650d533fbf6e2507e43b8baf1ec0e9574b07a685be986f5e23c9289f0d65318c"
+  },
+  "guest": {
+    "sdp": null,
+    "tools": {
+      "plms": "/system/bin/plms",
+      "plmsctrl": "/system/bin/plmsctrl",
+      "slm": "/system/bin/slm",
+      "slmctl": "/system/bin/slmctl"
+    },
+    "uname": "QNX qshift 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64"
+  },
+  "host": {
+    "packages": {
+      "qplms": "2.0.1.00009",
+      "qplms.utils": "2.0.1.00009",
+      "slm": "0.0.1.00135"
+    },
+    "qconfig": "8.0.0",
+    "sdp_path": "D:\\qnx800"
+  },
+  "operation": {
+    "op": "kill",
+    "target": "server"
+  },
+  "replay": false,
+  "run_id": "real-kill-baseline"
+}

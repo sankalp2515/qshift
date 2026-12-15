@@ -1,0 +1,159 @@
+{
+  "details": {
+    "plms": {
+      "O1": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(driver) before initial START(server); observed driver at line 1, server at line 2"
+      },
+      "O2": {
+        "events": [
+          2,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 2, client at line 3"
+      },
+      "O3": {
+        "events": [
+          1,
+          5,
+          6
+        ],
+        "observed": "replaced pid 1889017952 with live pid 1890279509"
+      },
+      "O4": {
+        "events": [
+          5
+        ],
+        "observed": "missing old PID TERM for server"
+      },
+      "O5": {
+        "events": [
+          2
+        ],
+        "observed": "kept pid 1889058924"
+      },
+      "O6": {
+        "events": [
+          6
+        ],
+        "observed": "missing new PID START for server"
+      },
+      "O7": {
+        "events": [],
+        "observed": "missing old PID TERM for client, server"
+      },
+      "O8": {
+        "events": [
+          3
+        ],
+        "observed": "kept pid 1889095795"
+      },
+      "O9": {
+        "events": [],
+        "observed": "missing new PID START for client, server"
+      }
+    },
+    "slm": {
+      "O1": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(driver) before initial START(server); observed driver at line 1, server at line 2"
+      },
+      "O2": {
+        "events": [
+          2,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 2, client at line 3"
+      },
+      "O3": {
+        "events": [
+          1,
+          7,
+          8
+        ],
+        "observed": "replaced pid 1883922585 with live pid 1885753393"
+      },
+      "O4": {
+        "events": [
+          6,
+          7
+        ],
+        "observed": "expected old PID TERM(server) before old PID TERM(driver); observed server at line 6, driver at line 7"
+      },
+      "O5": {
+        "events": [
+          2,
+          6,
+          9
+        ],
+        "observed": "replaced pid 1883947163 with live pid 1885778007"
+      },
+      "O6": {
+        "events": [
+          8,
+          9
+        ],
+        "observed": "expected new PID START(server) after new PID START(driver); observed server at line 9, driver at line 8"
+      },
+      "O7": {
+        "events": [
+          5,
+          6
+        ],
+        "observed": "expected old PID TERM(client) before old PID TERM(server); observed client at line 5, server at line 6"
+      },
+      "O8": {
+        "events": [
+          3,
+          5,
+          10
+        ],
+        "observed": "replaced pid 1883967645 with live pid 1885798501"
+      },
+      "O9": {
+        "events": [
+          9,
+          10
+        ],
+        "observed": "expected new PID START(client) after new PID START(server); observed client at line 10, server at line 9"
+      }
+    }
+  },
+  "equivalent": false,
+  "plms": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "FAIL",
+    "O5": "FAIL",
+    "O6": "FAIL",
+    "O7": "FAIL",
+    "O8": "FAIL",
+    "O9": "FAIL"
+  },
+  "reasons": [
+    "O4 term_before(server): FAIL under plms: missing old PID TERM for server",
+    "O5 relaunched(server): FAIL under plms: kept pid 1889058924",
+    "O6 start_after(server): FAIL under plms: missing new PID START for server",
+    "O7 term_before(client): FAIL under plms: missing old PID TERM for client, server",
+    "O8 relaunched(client): FAIL under plms: kept pid 1889095795",
+    "O9 start_after(client): FAIL under plms: missing new PID START for client, server"
+  ],
+  "slm": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS",
+    "O5": "PASS",
+    "O6": "PASS",
+    "O7": "PASS",
+    "O8": "PASS",
+    "O9": "PASS"
+  }
+}

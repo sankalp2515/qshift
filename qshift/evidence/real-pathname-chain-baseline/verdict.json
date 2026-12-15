@@ -1,0 +1,164 @@
+{
+  "details": {
+    "plms": {
+      "O1": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(driver) before initial START(server); observed driver at line 1, server at line 2"
+      },
+      "O2": {
+        "events": [
+          2,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 2, client at line 3"
+      },
+      "O3": {
+        "events": [
+          1,
+          7,
+          8
+        ],
+        "observed": "replaced pid 1879326826 with live pid 1881145403"
+      },
+      "O4": {
+        "events": [
+          6,
+          7
+        ],
+        "observed": "expected old PID TERM(server) before old PID TERM(driver); observed server at line 6, driver at line 7"
+      },
+      "O5": {
+        "events": [
+          2,
+          6,
+          9
+        ],
+        "observed": "replaced pid 1879392364 with live pid 1881174122"
+      },
+      "O6": {
+        "events": [
+          8,
+          9
+        ],
+        "observed": "expected new PID START(server) after new PID START(driver); observed server at line 9, driver at line 8"
+      },
+      "O7": {
+        "events": [
+          5,
+          6
+        ],
+        "observed": "expected old PID TERM(client) before old PID TERM(server); observed client at line 5, server at line 6"
+      },
+      "O8": {
+        "events": [
+          3,
+          5,
+          10
+        ],
+        "observed": "replaced pid 1879421056 with live pid 1881202827"
+      },
+      "O9": {
+        "events": [
+          9,
+          10
+        ],
+        "observed": "expected new PID START(client) after new PID START(server); observed client at line 10, server at line 9"
+      }
+    },
+    "slm": {
+      "O1": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(driver) before initial START(server); observed driver at line 1, server at line 2"
+      },
+      "O2": {
+        "events": [
+          2,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 2, client at line 3"
+      },
+      "O3": {
+        "events": [
+          1,
+          7,
+          8
+        ],
+        "observed": "replaced pid 1874419844 with live pid 1876172873"
+      },
+      "O4": {
+        "events": [
+          6,
+          7
+        ],
+        "observed": "expected old PID TERM(server) before old PID TERM(driver); observed server at line 6, driver at line 7"
+      },
+      "O5": {
+        "events": [
+          2,
+          6,
+          9
+        ],
+        "observed": "replaced pid 1874452627 with live pid 1876230244"
+      },
+      "O6": {
+        "events": [
+          8,
+          9
+        ],
+        "observed": "expected new PID START(server) after new PID START(driver); observed server at line 9, driver at line 8"
+      },
+      "O7": {
+        "events": [
+          5,
+          6
+        ],
+        "observed": "expected old PID TERM(client) before old PID TERM(server); observed client at line 5, server at line 6"
+      },
+      "O8": {
+        "events": [
+          3,
+          5,
+          10
+        ],
+        "observed": "replaced pid 1874505834 with live pid 1876271209"
+      },
+      "O9": {
+        "events": [
+          9,
+          10
+        ],
+        "observed": "expected new PID START(client) after new PID START(server); observed client at line 10, server at line 9"
+      }
+    }
+  },
+  "equivalent": true,
+  "plms": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS",
+    "O5": "PASS",
+    "O6": "PASS",
+    "O7": "PASS",
+    "O8": "PASS",
+    "O9": "PASS"
+  },
+  "reasons": [],
+  "slm": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS",
+    "O5": "PASS",
+    "O6": "PASS",
+    "O7": "PASS",
+    "O8": "PASS",
+    "O9": "PASS"
+  }
+}

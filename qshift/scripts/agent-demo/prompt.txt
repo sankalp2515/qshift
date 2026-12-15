@@ -1,0 +1,94 @@
+We are moving our QNX 8.0 startup from SLM to QPLMS. Below is our SLM config (the behaviour we must keep) and the QPLMS config an integrator wrote by hand. It boots fine.
+
+Use the QShift tools to check on our QNX target whether recovery after restart(server) is unchanged. If it isn't, repair the QPLMS config with the smallest change that keeps the integrator's other choices, and verify again. Don't claim success unless qshift_verify returns equivalent=true. Finish with: the final verdict, the run ids, each line you changed and why (cite the SLM line), and the final config.
+
+SLM config (slm.xml):
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<SLM:system>
+    <SLM:component name="server">
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ server @TRACE@ @READY@</SLM:args>
+        <SLM:waitfor wait="pathname" polltime="100:5000">@FIXTURE_DIR@/server.ready</SLM:waitfor>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+    <SLM:component name="client">
+        <SLM:depend state="session">server</SLM:depend>
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ client @TRACE@ @READY@</SLM:args>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+    <SLM:component name="control">
+        <SLM:depend state="stateless">server</SLM:depend>
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ control @TRACE@ @READY@</SLM:args>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+</SLM:system>
+```
+
+Hand-migrated QPLMS config:
+```
+// Hand-migrated from slm.xml by an integrator (session-client).
+// Looks right, boots fine. Recovery not yet checked on target.
+
+component "server" {
+    task "main" {
+        command = "/bin/sh"
+        args = "@FIXTURE@ server @TRACE@ @READY@"
+        exec()
+        waitfor_pathname("@FIXTURE_DIR@/server.ready", 100, 5000)
+    }
+    task "stop" {
+        signal = 15
+        term_timeout = 3000
+    }
+    task "recovery" {
+        repair = "RESTART"
+        max_tries = 2
+        wait_time = 0
+    }
+    start_sequence = ["main"]
+    stop_sequence = ["stop"]
+}
+
+component "client" {
+    depend = ["server:stateless"]
+    task "main" {
+        command = "/bin/sh"
+        args = "@FIXTURE@ client @TRACE@ @READY@"
+        exec()
+    }
+    task "stop" {
+        signal = 15
+        term_timeout = 3000
+    }
+    task "recovery" {
+        repair = "RESTART"
+        max_tries = 2
+        wait_time = 0
+    }
+    start_sequence = ["main"]
+    stop_sequence = ["stop"]
+}
+
+component "control" {
+    depend = ["server:session"]
+    task "main" {
+        command = "/bin/sh"
+        args = "@FIXTURE@ control @TRACE@ @READY@"
+        exec()
+    }
+    task "stop" {
+        signal = 15
+        term_timeout = 3000
+    }
+    task "recovery" {
+        repair = "RESTART"
+        max_tries = 2
+        wait_time = 0
+    }
+    start_sequence = ["main"]
+    stop_sequence = ["stop"]
+}
+```

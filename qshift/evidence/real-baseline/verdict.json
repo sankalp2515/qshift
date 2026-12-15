@@ -4,16 +4,16 @@
       "O1": {
         "events": [
           1,
-          2
+          3
         ],
-        "observed": "expected initial START(server) before initial START(client); observed server at line 1, client at line 2"
+        "observed": "expected initial START(server) before initial START(client); observed server at line 1, client at line 3"
       },
       "O2": {
         "events": [
           1,
-          3
+          2
         ],
-        "observed": "expected initial START(server) before initial START(control); observed server at line 1, control at line 3"
+        "observed": "expected initial START(server) before initial START(control); observed server at line 1, control at line 2"
       },
       "O3": {
         "events": [
@@ -21,7 +21,7 @@
           6,
           7
         ],
-        "observed": "replaced pid 12947496 with live pid 13193254"
+        "observed": "replaced pid 1958637601 with live pid 1958899744"
       },
       "O4": {
         "events": [
@@ -32,11 +32,11 @@
       },
       "O5": {
         "events": [
-          2,
+          3,
           5,
           8
         ],
-        "observed": "replaced pid 12972074 with live pid 13238315"
+        "observed": "replaced pid 1958670371 with live pid 1958952995"
       },
       "O6": {
         "events": [
@@ -47,9 +47,9 @@
       },
       "O7": {
         "events": [
-          3
+          2
         ],
-        "observed": "kept pid 12972073"
+        "observed": "kept pid 1958670370"
       }
     },
     "slm": {
@@ -73,7 +73,7 @@
           6,
           7
         ],
-        "observed": "replaced pid 12165158 with live pid 12406823"
+        "observed": "replaced pid 1957814305 with live pid 1958076448"
       },
       "O4": {
         "events": [
@@ -88,7 +88,7 @@
           5,
           8
         ],
-        "observed": "replaced pid 12181545 with live pid 12439593"
+        "observed": "replaced pid 1957838882 with live pid 1958121508"
       },
       "O6": {
         "events": [
@@ -101,7 +101,7 @@
         "events": [
           3
         ],
-        "observed": "kept pid 12181546"
+        "observed": "kept pid 1957838883"
       }
     }
   },

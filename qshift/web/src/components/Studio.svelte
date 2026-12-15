@@ -287,7 +287,7 @@
                   {/each}
                 </ol>
               {:else if !job.done}
-                <div class="indet" role="progressbar" aria-label="Running on guest" aria-valuemin="0" aria-valuemax="60" aria-valuenow={Math.min(60, Math.round(elapsed))} aria-valuetext="{elapsed.toFixed(0)} seconds of about 60"><span style="width: {Math.min(95, (elapsed / 60) * 100)}%"></span></div>
+                <div class="indet" role="progressbar" aria-label="Running on guest" aria-valuemin="0" aria-valuemax="60" aria-valuenow={Math.min(60, Math.round(elapsed))} aria-valuetext="{elapsed.toFixed(0)} seconds of about 60"><span style="transform: scaleX({Math.min(0.95, elapsed / 60)})"></span></div>
                 <p class="muted">{lastStage?.detail ?? "Starting…"}</p>
               {/if}
               {#if job.error}
@@ -369,10 +369,8 @@
   }
   .label,
   .lbl {
-    font-size: 0.6875rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.8125rem;
+    font-weight: 500;
   }
   .label {
     color: var(--on-teal-2);
@@ -728,7 +726,8 @@
     display: block;
     height: 100%;
     background: var(--teal-2);
-    transition: width 250ms linear;
+    transform-origin: left center;
+    transition: transform 250ms linear;
   }
   .runbar {
     display: flex;

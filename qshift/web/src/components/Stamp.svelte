@@ -29,69 +29,68 @@
 {/key}
 
 <style>
+  /* The verdict as a flat instrument readout: a fault-orange block when recovery changed, a plain
+     ink block when it did not. No rotation, no double border, sentence case. */
   .stamp {
     display: grid;
-    gap: 6px;
-    text-align: center;
-    padding: 12px 16px 10px;
-    border: 3px solid currentColor;
-    outline: 1px solid currentColor;
-    outline-offset: 3px;
+    gap: 4px;
+    text-align: left;
+    padding: 14px 18px 14px 16px;
+    border: 1px solid currentColor;
+    border-left-width: 6px;
     background: var(--sheet);
-    transform: rotate(-3.5deg);
-    max-width: 260px;
-    animation: land 650ms var(--ease) 120ms backwards;
+    max-width: 300px;
+    animation: land 280ms var(--ease-out) 60ms backwards;
   }
   .main {
-    font-size: 1.375rem;
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    line-height: 1.05;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
   }
   .sub {
-    font-size: 0.6875rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ink-2);
   }
   .mini {
-    padding: 6px 8px 5px;
-    gap: 3px;
-    border-width: 2px;
-    outline-offset: 2px;
-    transform: rotate(-2deg);
+    padding: 8px 10px 8px 10px;
+    gap: 2px;
+    border-left-width: 4px;
     max-width: none;
     animation: none;
   }
   .mini .main {
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
   }
   .mini .sub {
-    font-size: 0.5625rem;
+    font-size: 0.75rem;
   }
   .not_equivalent {
     color: var(--fail);
+    background: var(--fail-soft);
   }
   .equivalent {
     color: var(--pass);
+    background: var(--pass-soft);
   }
   .unverified {
     color: var(--none);
     border-style: dashed;
-    outline-style: dashed;
   }
   @keyframes land {
-    0% {
-      transform: rotate(-3.5deg) scale(1.18);
-      filter: blur(1.5px);
+    from {
+      opacity: 0;
+      transform: translateY(4px);
     }
-    60% {
-      transform: rotate(-3.5deg) scale(0.97);
-      filter: blur(0);
+    to {
+      opacity: 1;
+      transform: none;
     }
-    100% {
-      transform: rotate(-3.5deg) scale(1);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stamp {
+      animation: none;
     }
   }
 </style>

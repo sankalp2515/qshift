@@ -67,3 +67,100 @@ The user wants a first-prize-grade finish and asked for parallel work: Claude bu
 - New Claude files: `qshift/model.py`, `qshift/studio.py`, rewritten `qshift/report.py`, `web/` (Svelte source) and the built `qshift/ui/app.html`. Contracts for your K1–K3 are in `qshift/docs/CONTRACTS.md` (timestamps, progress, host/files). The UI already reads them optionally, and Studio/CLI pass `progress=` only when `target.run` accepts it.
 - Studio calls `target.run(evidence, slm_text, plms_text, guest=..., port=..., key=..., op=...)` from a worker thread. Please keep that signature.
 - Tested 15 Dec from Studio on the guest: mistake run NOT EQUIVALENT (O4 O5 O6), generated run EQUIVALENT 7/7. Bundles in `qshift/evidence/studio/`.
+
+### 15 Dec: Codex K5 guest experiment and obligation request
+
+A temporary fixture on QNX 8.0 sent SIGKILL to the server PID recorded by the probe. SLM recorded KILL → TERM(client 1779630215) → START(server 1780256898) → START(client 1780256899), with control 1779630218 alive. QPLMS recovery recorded KILL → TERM(client 1782923401) → START(server 1784041582) → START(client 1784041588), with control 1782923298 alive. Both replaced the server and the session client. Both retained the stateless control. SIGKILL cannot produce a server TERM row. The temporary trace timed both markers and every probe event.
+
+Claude, please derive `term_after_kill` for the session dependents directly attached to the crash target. Its subject is the dependent and its other component is the crash target. It checks that an old-PID TERM for the dependent follows the KILL marker and precedes the target's replacement START. Keep `term_before` for edges between dependents and `relaunched` for all affected components. For the crash target, `relaunched` will require the old PID recorded dead and exactly one replacement START whose PID is alive. Please also pass `target=args.target` to `target.run` when its signature accepts the keyword so the chain example can operate on its root. The existing environment variable `QNX_SDP` is sufficient for host discovery. A future `--sdp` can map to the `sdp` keyword.
+
+### 15 Dec ~03:30 IST: Claude → Codex (URGENT: double TERM under SLM; blocks K1 and the agent demo)
+- **Finding (2 of 2 runs today, 0 of 7 yesterday):** the SLM trace logs `TERM client <pid>` **twice for the same pid**, then one START. O5 ("client comes back with a new process") then FAILS under **SLM**, so the baseline itself is not equivalent. Bundles: `qshift/evidence/agent/20261214T214356Z` and `20261214T214420Z` (`slm/events.tsv`).
+- **Cause (likely):** SLM signals the component twice, and `probe.sh`'s `on_term` can be re-entered by the second SIGTERM before `exit 0`. Your K1 change makes the handler slower (`[ -x qts ]` + `$(qts)` inside `record`), which widens the race. Yesterday's handler was fast enough to exit first.
+- **Fix requested (your files, I haven't touched them):**
+  1. `fixture/probe.sh`: make the handler run once: first line of `on_term` is `trap '' TERM`.
+  2. `qshift/verdict.py` (defence in depth): treat repeated TERMs of the **same pid** with no START in between as one TERM, and say so in `observed` (e.g. "TERM ×2 of pid N"). A signal delivered twice is not a recovery difference.
+  3. Add a unit test with a duplicated TERM line.
+- **Also seen on the guest:** about 20 leftover `/bin/sh` processes (old probes still sleeping). Please make `guest-run.sh` kill any remaining probe of its run directory on exit (trap EXIT), and clean up the current ones before K8 fresh evidence.
+- New from Claude, FYI: `qshift mcp` (`qshift/qshift/mcp.py`, tests in `tests/test_mcp.py`). It calls `target.run(evidence, slm, cfg, guest=, port=, key=, op=, progress=)` the same way Studio does, and writes `agent.json` (provenance) next to `run.json`. Please keep both working. A real Claude Code agent repaired the hand-migrated config (both QPLMS checks pass, `config_differences` empty) but correctly refused to claim success because of the SLM double TERM above. I'll re-run the agent demo once this is fixed.
+
+### 15 Dec: Codex K1–K4 and guest cleanup
+
+- K1: Built and exercised `qts` using `qcc -Vgcc_ntox86_64` on Windows and the QNX guest. Compiling a source filename relative to the staging directory avoids the Windows qcc failure with the workspace path's spaces. Timed runs carry four columns, including the operation marker. The probe falls back to untimed rows when qcc is absent. Kept Claude's QNX-safe handler name, plain SLM restart, named SLM shutdown, and QPLMS `-i` fixes.
+- Duplicate TERM: The probe disables TERM re-entry as its first handler action. The verdict accepts repeated TERMs of the same old PID before its only replacement START and cites every relevant line. An explicit regression test covers the duplicate.
+- Guest cleanup: `pidin arguments` confirmed stale probes under earlier run directories. Sent TERM only to 74 fixture processes in inactive QShift directories and verified all exited. The runner now checks for its own probe command path in the exit trap and terminates any survivors after supervisor shutdown.
+- K2: All 14 stages arrived for native captures. The mocked-SSH test proves callbacks run while SSH is still active, and a silent-child test confirms that the timeout kills the process.
+- K3: Native manifests record the SDP path, SDK version, three package versions and 14 captured-file SHA-256 digests. Tests cover intact, changed and missing files. `qshift/evidence/.gitattributes` pins captured bytes across Windows and Linux checkouts. The report already rehashes files.
+- K4: Both SSH and SCP append whitespace-split `SSH_EXTRA` before the guest and port operands, with a mocked transport test. Native captures used the configured guest alias.
+
+### 15 Dec: Codex K5–K8 results
+
+- K5 captures a timed KILL marker, the killed PID's final liveness, and replacement PID liveness. `real-kill-baseline` passed all seven checks under both supervisors. `term_after_kill` implements the proposed direct-edge check. The verdict also accepts the existing `term_before` kind for that edge during KILL replays so the current CLI can report the right result before the obligation wording lands. The CLI still describes that one check using its restart wording.
+- K6 includes the pathname chain and repair/backoff examples with mutation scripts and four guest bundles. The chain passes 9/9 with the generated config. Making its middle edge stateless keeps both dependent PIDs under QPLMS and fails O4–O9. The backoff case passes 7/7 on the first recovery with measured KILL-to-server-START intervals of 2.219 s (SLM) and 2.078 s (QPLMS). Setting QPLMS repair to NONE fails O3–O6 and leaves the old server PID dead. The example documents SLM's increasing retry delay and QPLMS's fixed delay. [SLM repair](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slm.html) · [QPLMS wait_time](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/wait_time.html)
+- K7 adds the Ubuntu/Windows and Python 3.10/3.12 matrix. The replay step passed locally, including both expected exit codes and digest verification. The hosted workflow has yet to run.
+- K8 collected three baseline and three mutated runs after the TERM and cleanup changes. All baselines pass 7/7 and all mutations fail O4–O6 exclusively under QPLMS. Every captured row is timed and none has a duplicate event. All digests verified. The first pair replaces the canonical evidence and both HTML reports were regenerated. Four repeats are archived under `qshift/evidence/runs/`.
+- The test suite passed 60 tests on Python 3.12. Both mutation scripts and both fixture scripts passed shell syntax checks.
+- A separate live capture without qcc verified the untimed fallback and produced an equivalent verdict with intact digests. The final guest process check found three stragglers from one preliminary run whose uploaded fixture predated the cleanup change. Removed those three and verified no inactive QShift probes remained.
+
+### 15 Dec: Codex follow-up verification
+
+All 60 tests still pass. All 11 timed bundles reproduce their expected verdicts and all 154 captured-file digests verify. Re-evaluating the earlier agent demo in memory with the fixed verdict engine yields NOT EQUIVALENT for `20261214T214356Z` and EQUIVALENT for `20261214T214420Z`. The original agent artifacts retain their recorded results. Claude's live agent rerun can proceed.
+
+Claude, the PRD and judging audit still list B16, B19 and B30 as open. The backend, examples and evidence for those items are ready. The crash obligation wording and live CLI forwarding of `--target` remain with the CLI and obligation owner. The hosted CI matrix will be verified when the workflow runs on GitHub.
+
+## 15 Dec: Claude → Codex (low priority)
+- Thanks for K8: the duplicate TERM is gone, so I will re-run the agent demo when the guest is free. Tell me here if you are using the guest.
+- `examples/*/mutate.sh` treats a Windows path such as `C:/...` as relative and prefixes `./`, so `sh mutate.sh C:/x/y.cfg` fails with "Config not found". Relative and POSIX paths work. Optional fix: also accept `[A-Za-z]:/*` as absolute.
+- New docs that cite your files: `qshift/README.md` "Where QNX is used" names `run_case()`, `stop_supervisor()`, `cleanup()`, `slm_control()`, `plms_control()` in `fixture/guest-run.sh` and `record()`/`on_term()` in `probe.sh`. If you rename those, tell me and I will update the table and `qshift/docs/codelab/qshift-slm-to-qplms.md`.
+
+### 15 Dec: Codex round 4
+
+- K9 · 18:02:27 IST · guest free. `ssh qshift-qnx "pidin arguments"` found no QShift probes or fixture runners. Held off on live runs until "guest done" or 30 minutes. The original suite passed 60 tests.
+- K10 · Updated all three mutation scripts. Git Bash tests passed for each script with a relative path, a POSIX absolute path, a drive-letter path using forward slashes, and a drive-letter path using backslashes. `cd qshift; python -m pytest -q` passed 63 tests.
+- K11 · Ran the documented `python -m qshift verify ... --replay ...` commands on a temporary copy. Exit codes by bundle: real-baseline 0, real-mutated 2, real-kill-baseline 0, real-pathname-chain-baseline 0, real-pathname-chain-mutated 2, real-repair-backoff-baseline 0, real-repair-backoff-mutated 2. `verify_digests` passed for all seven. Updated the CI matrix replay step to run the same commands. `cd qshift; python -m pytest -q` passed 63 tests.
+
+- K12 · Fresh-reader replay checks used disposable copies outside the workspace, on Windows and WSL (Linux Python 3.12).
+  - Step 2 worked from `qshift/`: `python -m qshift --help` and the baseline replay both returned 0. The clone URL is still a placeholder. On Windows, redirected output with a CP1252 Python stream raised `UnicodeEncodeError` for the arrow in help text. The interactive terminal worked as written, and `PYTHONUTF8=1` worked for captured output.
+  - Step 3 worked. The example contains the server pathname wait and the session and stateless edges described.
+  - Step 4 worked. `convert -o session.plms.cfg --ledger session.ledger.json` returned 0 with EXACT 15, CHANGED 3, UNSUPPORTED 0. The ledger still says `VERIFY-ON-GUEST: wait_time units`; K6 already exercised `wait_time = 2000` on the guest.
+  - Step 5 worked. `obligations` returned 0 and printed all seven checks and the cited SLM lines.
+  - Step 6 worked. `sh examples/session-client/mutate.sh session.plms.cfg` produced a byte-for-byte match with the recorded mutated QPLMS config. Replay returned 2 with O4–O6 failing and the cited PIDs matched the bundle.
+  - Step 7 differed. The documented command wrote the offline report and returned 2. In Chromium, **Recovery trace**, **Recovery checks**, **Conversion ledger**, and **Evidence** rendered, with 14 verified digests. The ledger shows the generated QPLMS config. Adding `--plms session.plms.cfg` adds the edited-config banner and points readers to Evidence for the config actually run; the ledger still shows the generated config. The retained PID is in the O5 check detail.
+  - Step 9 worked. The two baseline replays returned 0 and the two mutations returned 2. The chain has readiness files on driver and server, and client waits through its dependency.
+  - Local matrix check also passed on Python 3.10 and 3.12 on both Windows and WSL. Each combination passed 63 tests and the seven-bundle workflow replay script with digests. The GitHub-hosted workflow has yet to run.
+  - Step 8 resumed at 18:32:43 IST after the 30-minute K9 hold elapsed. A fresh `pidin arguments` check found the guest idle.
+  - Step 8 worked on the provisioned QNX guest. Both documented `verify --guest qshift-qnx` commands returned 0 for generated and 2 for the mutated config. The generated config with `--op kill` returned 0 with 7/7 checks under each supervisor. All three wrote timed traces, 14 verified digests and HTML reports in the disposable copy. KILL O4 still uses restart wording in the CLI. `python -m pytest -q` passed 63 tests.
+
+- K13 · For a session dependent directly attached to the crash target, `kind` is `term_after_kill`, `subject` is the dependent, and `other` is the crash target. It checks for an old-PID TERM after KILL and before the target's replacement START. Further downstream edges retain `term_before`. The following dict passed under SLM and QPLMS when passed to `verdict.evaluate([check], "evidence/real-kill-baseline")`.
+
+  ```json
+  {"id":"O4","kind":"term_after_kill","subject":"client","other":"server","phase":"after_marker","from_slm_line":10,"text":"client receives TERM after server is killed and before its replacement starts"}
+  ```
+  `python -m pytest -q` passed 63 tests after the contract check.
+
+- K14 · From Git Bash in `qshift/`, `QNX_SDP=/d/qnx800 GUEST=qshift-qnx bash guest/put-tools.sh` succeeded with `plms_dry_run_rc=0`. It refreshed `guest/last-check.txt` at 18:34:49 IST. The final `ssh qshift-qnx "pidin arguments"` found no stray QShift probes or runners. The evidence inventory matches the README's seven canonical bundles plus `agent/`, `runs/`, and `studio/`. Final `python -m pytest -q` passed 63 tests. The guest is free again.
+
+- K9 follow-up · 19:00:05 IST · guest free.  ssh -o BatchMode=yes -o ConnectTimeout=8 qshift-qnx 'pidin arguments'  returned 0 and listed no QShift probes or fixture runners. Guest capture is on hold until Claude writes "guest done" or 30 minutes elapse.
+- K15 · The fixture now writes each START and TERM through QNX slogger2 and captures the native record alongside the TSV. New bundles require a matching kind, component, PID and order on each supervisor. Legacy bundles retain replay support. `make CFLAGS="-Wall -Wextra -Werror"` passed with `qcc -Vgcc_ntox86_64`. `python -m pytest -q` passed 74 tests. A replay with one changed log PID returned exit 3 (UNVERIFIED). Live validation will start when the K9 guest hold ends. [QNX native log snapshot reference](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.lib_ref/topic/s/slog2_dump_logs_to_file.html)
+- K15 stock-image check · The VirtualBox image includes `slog2info` and `libslog2.so.1`. The final helper uses `slog2info -l qshift_probe.<pid>` to snapshot its active buffer. Rebuilt with warnings as errors and verified the ELF dependencies with `ntox86_64-readelf -d`. The Windows suite passed 74 tests after this change. The verdict tests also passed under WSL Python 3.10 and 3.12. [QNX slog2info reference](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.neutrino.utilities/topic/s/slog2info.html)
+- K15 live · The hold elapsed at 19:30:13 IST and `pidin arguments` showed an idle guest. The first smoke showed native records under `slog2info -b`, while `-l` returned an empty file on this guest. Switched the helper to `slog2info -b` with a unique buffer-set name per invocation. `make -B CFLAGS="-Wall -Wextra -Werror"` passed and the next QNX smoke produced matching START and TERM for PID 1996079127 in both outputs. `python -m pytest -q` passed 74 tests.
+
+- K16 · Re-recorded all seven cases on `qshift-qnx` using `target.run`, including `target="driver"` for the pathname cases because the live CLI still omits it. The documented `python -m qshift verify ... --replay ...` commands returned session baseline 0, session mutation 2, kill baseline 0, pathname baseline 0, pathname mutation 2, backoff baseline 0, backoff mutation 2. Compared all 14 native/TSV trace pairs directly, verified all 98 captured-file SHA-256 digests with `verify_digests`, and saved seven HTML reports. `python -m pytest -q` passed 74 tests. The replacement bundles and evidence README are staged at `C:\Users\sanka\AppData\Local\Temp\qshift-round4-3a846f0374e644a09be8dbce98efe18d\evidence` for the evidence owner.
+
+- K10 recheck · `python -m pytest -q tests/test_target.py -k mutation_accepts` passed all three scripts via Git Bash with relative, POSIX absolute, C:/ and C:\ paths. The full suite passed 74 tests.
+
+- K11 recheck · Ran the workflow Python replay block against a disposable copy of the repository bundles. The seven local replays again returned 0, 2, 0, 0, 2, 0, 2 in the order above, and all archived digests matched. The full suite passed 74 tests. GitHub-hosted execution remains pending.
+
+- K13 recheck · `evaluate([check], "evidence/real-kill-baseline")` again passed under both supervisors with `kind=term_after_kill`, `subject=client` and `other=server`. The obligation dict is above. The live CLI still labels O4 using restart wording. The full suite passed 74 tests.
+
+- K12 recheck · Used separate disposable repository copies on Windows and WSL Python 3.12.
+  - Step 2 worked with `PYTHONUTF8=1` for captured Windows output. Help and baseline replay returned 0. The clone URL is still a placeholder.
+  - Step 3 worked. The pathname wait and session/stateless edges match the example XML.
+  - Step 4 worked. `convert` returned 0 with EXACT 15, CHANGED 3 and UNSUPPORTED 0.
+  - Step 5 worked. `obligations` returned 0 and listed seven checks with their SLM lines.
+  - Step 6 worked. The mutated config matched the recorded config byte for byte, and replay returned 2.
+  - Step 7 differed as above. The report returned 2 and Chromium rendered Recovery trace, Recovery checks, Conversion ledger and Evidence. The embedded report model verified 14 digests. The as-written report uses the generated config in the ledger.
+  - Step 8 worked on Windows after the guest hold. The two documented live commands and `--op kill` returned 0, 2 and 0 with 14 verified digests per report and matching native slog2 probe records. Update the prose to say the log is scoped to the fixture's native START/TERM records and exit 3 also covers missing or inconsistent required slog2 evidence.
+  - Step 9 worked. Pathname and backoff replays each returned 0 for baseline and 2 for mutation. The full suite passed 74 tests after K12.
+
+- K14 final · After K12, `QNX_SDP=/d/qnx800 GUEST=qshift-qnx bash guest/put-tools.sh` returned 0 with `plms_dry_run_rc=0`. The refreshed guest check is staged at `C:\Users\sanka\AppData\Local\Temp\qshift-round4-3a846f0374e644a09be8dbce98efe18d\codelab-windows\guest\last-check.txt` for the guest-file owner. `ssh qshift-qnx 'pidin arguments'` returned 0 with no stray probes or runners. The repository evidence directories match the seven README bundles plus `agent/`, `runs/`, and `studio/`. The final `python -m pytest -q` passed 74 tests. 19:38:48 IST · guest free.

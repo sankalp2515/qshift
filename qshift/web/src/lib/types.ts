@@ -53,6 +53,8 @@ export interface Trace {
   name: string;
   events: TraceEvent[];
   timed: boolean;
+  /** ms from the operation marker to the last START after it; information only */
+  recovery_ms?: number | null;
   liveness: Record<string, { pid: string; alive: boolean }>;
   files: Record<string, string>;
   truncated: string[];
@@ -102,6 +104,8 @@ export interface Model {
   traces: Partial<Record<Side, Trace | null>> | null;
   integrity: Integrity | null;
   evidence: string | null;
+  /** Present when an AI agent proposed the QPLMS config through `qshift mcp`. */
+  provenance?: { author: string; via: string; client?: string; rationale?: string; submitted?: string } | null;
 }
 
 export interface RunSummary {

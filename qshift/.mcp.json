@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qshift": {
+      "command": "python",
+      "args": ["-m", "qshift", "mcp", "--guest", "qshift-qnx", "--evidence", "evidence"]
+    }
+  }
+}

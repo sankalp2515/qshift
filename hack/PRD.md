@@ -137,8 +137,8 @@ Order = priority. Don't start a Should until every Must is ✅ or blocked only o
 | B14 | **Reach evidence:** post a short question in the QNX community or on LinkedIn about SLM→QPLMS migration pain | U | 0.5 | B15 | At least one reply we may quote, with permission | ✅ |
 | B15 | Draft that community post for you | C | 0.2 | — | Draft in `hack/research/community-post.md` | ✅ |
 | B16 | S2 crash obligation: `kill -9 server` exercises `repair` vs `recovery` | X | 2.0 | B08 | Obligation passes on both supervisors, or shows an explained EXPECTED-DIFF | ⬜ |
-| B17 | S1 grounded AI assistant for CHANGED/UNSUPPORTED rows: off by default, citations from an allowlist only, labelled "hypothesis, run verify" | C | 3.0 | B09 | An uncited suggestion is discarded (test); one real suggestion verified on the guest | ⬜ |
-| B18 | S3 codelab: "Migrate an SLM config to QPLMS on QNX 8.0 and prove recovery" (GitHub Pages) | C | 2.5 | B08 | A fresh reader can follow it to a green verdict | ⬜ |
+| B17 | S1 grounded AI assistant for CHANGED/UNSUPPORTED rows: off by default, citations from an allowlist only, labelled "hypothesis, run verify" | C | 3.0 | B09 | An uncited suggestion is discarded (test); one real suggestion verified on the guest | 🟡 reshaped as `qshift mcp` (15 Dec): 5 tools, 14 tests, real Claude Code agent run on the guest fixed both swapped lines; final EQUIVALENT blocked by the SLM double-TERM fixture race (COLLAB, Codex) |
+| B18 | S3 codelab: "Migrate an SLM config to QPLMS on QNX 8.0 and prove recovery" (GitHub Pages) | C | 2.5 | B08 | A fresh reader can follow it to a green verdict | 🟡 drafted 15 Dec in QNX codelab format: `qshift/docs/codelab/qshift-slm-to-qplms.md` (11 steps; replay commands checked against the bundled evidence). Still to do: publish (Pages or PR to qnx/codelabs) and fill the repo URL |
 | B19 | S4 two more examples: a networking chain and a repair/backoff case | X | 1.5 | B08 | Both convert and verify on the guest | ⬜ |
 
 ### Epic E5: Pitch and submission
@@ -147,7 +147,7 @@ Order = priority. Don't start a Should until every Must is ✅ or blocked only o
 | B20 | Deck: replace the illustrative timeline with the real trace; fill the numbers ledger | C | 1.0 | B12 | Every number on a slide appears in the `09-pitch.md` ledger with its source | ⬜ |
 | B21 | Video script and shot list (under 3 minutes; problem in the first 20 s, mistake caught by 90 s) | C | 1.5 | B11 | Read-through takes under 2:50 | ⬜ |
 | B22 | Record the video and upload it publicly to YouTube | U | 1.5 | B21 | Public link works while logged out | ⬜ |
-| B23 | Prepare the repo for publishing: README with QNX version, target and toolchain; Apache-2.0 LICENSE; quickstart | C | 1.0 | B13 | Clean clone, `--replay` works by following the README alone | ⬜ |
+| B23 | Prepare the repo for publishing: README with QNX version, target and toolchain; MIT LICENSE (decided 15 Dec); quickstart | C | 1.0 | B13 | Clean clone, `--replay` works by following the README alone | ⬜ |
 | B24 | Create the public GitHub repo and push (your account) | U | 0.2 | B23 | Repo is public; licence shows in the About section | ⬜ |
 | B25 | Fill in and submit the Devpost form: category, bonus track, video, repo | U | 1.0 | B22, B24 | Receipt email received | ⬜ |
 | B26 | Mock judge Q&A, including "how many users need this?" | C | 0.5 | B20 | Answers added to `09-pitch.md` | ⬜ |

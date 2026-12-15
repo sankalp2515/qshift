@@ -6,7 +6,8 @@ if [ "$#" -ne 1 ]; then
     exit 1
 fi
 case "$1" in
-    /*) config=$1 ;;
+    /*|[A-Za-z]:/*) config=$1 ;;
+    [A-Za-z]:\\*) config=$(printf '%s' "$1" | tr '\134' '/') ;;
     *) config=./$1 ;;
 esac
 [ -f "$config" ] || { printf 'Config not found: %s\n' "$config" >&2; exit 1; }

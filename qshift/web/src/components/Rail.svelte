@@ -120,10 +120,8 @@
     gap: 6px;
   }
   .label {
-    font-size: 0.6875rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.8125rem;
+    font-weight: 500;
     color: var(--on-teal-2);
     padding: 0 8px;
   }

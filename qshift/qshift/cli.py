@@ -1,4 +1,4 @@
-"""qshift command line: convert, obligations, verify, report."""
+"""qshift command line: convert, obligations, verify, report, studio, mcp."""
 
 from __future__ import annotations
 
@@ -172,6 +172,11 @@ def cmd_studio(args, color):
                         key=args.key, ssh_port=args.ssh_port, open_browser=not args.no_browser)
 
 
+def cmd_mcp(args, color):
+    from . import mcp
+    return mcp.serve(Path(args.evidence), guest=args.guest, key=args.key, ssh_port=args.ssh_port)
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="qshift", description="Migrate QNX SLM configs to QPLMS and prove recovery is unchanged.")
     p.add_argument("--no-color", action="store_true")
@@ -205,6 +210,10 @@ def main(argv=None):
     st.add_argument("--key"); st.add_argument("--ssh-port", type=int, default=2222)
     st.add_argument("--no-browser", action="store_true")
 
+    mc = sub.add_parser("mcp", help="serve QShift to AI agents over MCP (stdio); only a QNX run can accept a fix")
+    mc.add_argument("--evidence", default="evidence"); mc.add_argument("--guest", default=None)
+    mc.add_argument("--key"); mc.add_argument("--ssh-port", type=int, default=2222)
+
     args = p.parse_args(argv)
     for stream in (sys.stdout, sys.stderr):
         try:
@@ -216,7 +225,7 @@ def main(argv=None):
         if args.cmd == "verify" and not args.replay and not args.guest:
             p.error("verify needs --guest user@host, or --replay <evidence dir>")
         return {"convert": cmd_convert, "obligations": cmd_obligations, "verify": cmd_verify,
-                "report": cmd_report, "studio": cmd_studio}[args.cmd](args, color)
+                "report": cmd_report, "studio": cmd_studio, "mcp": cmd_mcp}[args.cmd](args, color)
     except SlmError as exc:
         print(f"qshift: {exc}", file=sys.stderr)
         return 1

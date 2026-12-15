@@ -1,0 +1,95 @@
+[
+  {
+    "page": "reports/mutated.html",
+    "bundle": "real-mutated",
+    "example": "session-client",
+    "operation": "restart(server)",
+    "verdict": "Not equivalent",
+    "equivalent": false,
+    "checks": 7,
+    "files": 14,
+    "failing": [
+      "O4",
+      "O5",
+      "O6"
+    ]
+  },
+  {
+    "page": "reports/baseline.html",
+    "bundle": "real-baseline",
+    "example": "session-client",
+    "operation": "restart(server)",
+    "verdict": "Equivalent",
+    "equivalent": true,
+    "checks": 7,
+    "files": 14,
+    "failing": []
+  },
+  {
+    "page": "reports/kill-baseline.html",
+    "bundle": "real-kill-baseline",
+    "example": "session-client",
+    "operation": "kill(server)",
+    "verdict": "Equivalent",
+    "equivalent": true,
+    "checks": 7,
+    "files": 14,
+    "failing": []
+  },
+  {
+    "page": "reports/pathname-chain-mutated.html",
+    "bundle": "real-pathname-chain-mutated",
+    "example": "pathname-chain",
+    "operation": "restart(driver)",
+    "verdict": "Not equivalent",
+    "equivalent": false,
+    "checks": 9,
+    "files": 14,
+    "failing": [
+      "O4",
+      "O5",
+      "O6",
+      "O7",
+      "O8",
+      "O9"
+    ]
+  },
+  {
+    "page": "reports/pathname-chain-baseline.html",
+    "bundle": "real-pathname-chain-baseline",
+    "example": "pathname-chain",
+    "operation": "restart(driver)",
+    "verdict": "Equivalent",
+    "equivalent": true,
+    "checks": 9,
+    "files": 14,
+    "failing": []
+  },
+  {
+    "page": "reports/repair-backoff-mutated.html",
+    "bundle": "real-repair-backoff-mutated",
+    "example": "repair-backoff",
+    "operation": "kill(server)",
+    "verdict": "Not equivalent",
+    "equivalent": false,
+    "checks": 7,
+    "files": 14,
+    "failing": [
+      "O3",
+      "O4",
+      "O5",
+      "O6"
+    ]
+  },
+  {
+    "page": "reports/repair-backoff-baseline.html",
+    "bundle": "real-repair-backoff-baseline",
+    "example": "repair-backoff",
+    "operation": "kill(server)",
+    "verdict": "Equivalent",
+    "equivalent": true,
+    "checks": 7,
+    "files": 14,
+    "failing": []
+  }
+]

@@ -1,0 +1,1172 @@
+Dec 14 21:42:32.796                 io_sock.188432          main_buffer*    34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:33.808                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:33.809                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:33.809                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:34.813                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:34.814                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:34.814                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:35.818                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:35.819                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:35.819                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:36.823                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:36.823                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:36.824                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:37.829                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:37.829                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:37.830                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:38.835                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:38.835                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:38.835                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:39.840                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:39.844                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:39.845                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:40.853                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:40.853                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:40.854                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:41.856                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:41.857                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:41.857                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:42.862                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:42.863                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:42.863                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:43.872                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:43.872                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:43.872                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:44.876                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:44.877                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:44.878                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:45.885                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:45.886                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:45.886                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:46.899                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:46.900                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:46.900                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:47.912                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:47.912                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:47.913                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:48.924                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:48.925                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:48.925                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:49.934                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:49.935                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:49.935                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:50.941                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:50.942                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:50.942                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:51.945                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:51.945                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:51.945                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:52.958                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:52.959                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:52.959                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:53.963                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:53.963                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:53.964                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:54.967                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:54.968                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:54.968                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:55.977                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:55.978                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:55.978                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:56.982                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:56.983                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:56.983                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:57.990                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:57.990                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:57.990                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:42:58.997                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:42:58.997                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:42:58.998                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:00.018                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:00.018                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:00.019                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:01.022                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:01.022                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:01.022                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:02.030                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:02.031                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:02.035                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:03.040                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:03.041                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:03.041                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:04.044                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:04.047                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:04.048                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:05.055                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:05.055                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:05.056                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:06.064                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:06.064                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:06.064                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:07.068                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:07.068                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:07.068                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:08.082                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:08.082                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:08.082                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:09.090                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:09.090                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:09.091                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:10.096                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:10.096                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:10.097                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:11.100                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:11.100                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:11.100                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:12.104                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:12.105                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:12.105                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:13.113                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:13.114                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:13.115                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:14.121                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:14.122                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:14.122                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:15.135                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:15.135                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:15.135                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:16.147                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:16.147                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:16.148                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:17.153                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:17.156                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:17.157                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:18.161                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:18.161                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:18.161                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:19.171                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:19.171                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:19.172                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:20.178                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:20.179                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:20.179                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:21.191                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:21.191                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:21.192                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:22.204                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:22.205                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:22.206                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:23.215                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:23.215                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:23.216                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:24.223                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:24.224                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:24.225                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:25.231                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:25.232                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:25.232                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:26.234                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:26.235                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:26.235                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:27.239                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:27.239                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:27.240                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:28.245                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:28.246                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:28.246                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:29.252                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:29.252                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:29.253                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:30.261                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:30.262                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:30.262                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:31.266                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:31.267                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:31.267                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:32.273                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:32.274                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:32.274                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:33.280                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:33.281                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:33.281                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:34.294                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:34.294                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:34.294                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:35.300                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:35.300                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:35.300                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:36.308                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:36.308                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:36.308                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:37.311                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:37.311                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:37.312                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:38.316                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:38.317                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:38.317                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:39.325                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:39.325                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:39.325                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:40.331                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:40.331                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:40.332                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:41.345                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:41.346                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:41.347                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:42.349                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:42.350                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:42.350                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:43.366                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:43.368                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:43.369                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:44.373                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:44.373                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:44.374                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:45.377                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:45.378                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:45.379                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:46.391                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:46.391                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:46.392                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:47.399                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:47.399                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:47.400                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:48.404                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:48.404                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:48.404                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:49.413                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:49.414                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:49.414                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:50.420                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:50.420                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:50.421                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:51.425                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:51.428                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:51.429                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:52.433                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:52.433                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:52.434                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:53.441                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:53.441                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:53.441                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:54.449                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:54.450                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:54.450                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:55.459                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:55.459                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:55.460                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:56.469                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:56.469                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:56.469                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:57.475                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:57.475                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:57.475                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:58.488                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:58.489                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:58.489                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:43:59.500                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:43:59.502                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:43:59.502                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:00.515                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:00.515                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:00.516                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:01.529                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:01.529                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:01.530                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:02.538                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:02.539                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:02.539                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:03.542                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:03.543                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:03.543                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:04.551                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:04.552                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:04.552                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:05.557                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:05.558                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:05.559                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:06.563                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:06.564                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:06.565                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:07.579                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:07.580                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:07.580                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:08.585                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:08.586                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:08.586                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:09.592                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:09.592                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:09.593                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:10.602                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:10.602                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:10.603                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:11.609                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:11.610                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:11.610                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:12.615                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:12.616                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:12.616                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:13.619                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:13.620                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:13.620                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:14.623                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:14.623                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:14.623                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:15.625                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:15.626                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:15.627                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:16.632                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:16.632                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:16.632                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:17.637                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:17.638                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:17.638                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:18.644                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:18.645                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:18.645                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:19.652                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:19.653                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:19.654                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:20.659                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:20.660                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:20.660                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:21.673                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:21.673                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:21.675                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:22.676                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:22.678                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:22.679                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:23.767                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:23.768                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:23.768                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:24.775                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:24.775                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:24.776                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:25.791                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:25.795                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:25.795                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:26.800                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:26.801                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:26.801                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:27.810                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:27.810                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:27.810                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:28.817                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:28.819                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:28.820                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:29.828                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:29.828                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:29.828                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:30.832                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:30.832                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:30.833                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:31.837                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:31.837                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:31.838                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:32.850              io_usb_otg.307222           io-usb-otg*    12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:32.851              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:32.851              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:32.851                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:32.852              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:32.852              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:32.852              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:32.852                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:32.852              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:32.852              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:32.853                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:33.855              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:33.855              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:33.856                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:33.856                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:33.856              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:33.856                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:44:34.860                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:34.860              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:34.861                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:34.861              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:34.861              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:44:34.861                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:35.871              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:35.871              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:35.871              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:35.871              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:35.871              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:44:35.873                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:35.873              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:35.873              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:35.873              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:35.873                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:35.873              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:35.873              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:44:35.877                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:44:36.885                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:36.885              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:36.891                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:36.891              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:36.891              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:44:36.891                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:37.896                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:37.896              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:37.897              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:37.897                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:37.897              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:37.897              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:37.897                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:38.904              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:38.904              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:38.904              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:38.904              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:38.904              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:38.905                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:38.905              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:38.905              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:38.907              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:38.907                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:38.908              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:38.908              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:38.908                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:44:39.917                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:39.917              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:39.918              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:39.919                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:39.919              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:39.919              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:44:39.919                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:40.931              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:40.931              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:40.931              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:40.932              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:40.932              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:44:40.932                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:40.932              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:40.932              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:40.932              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:40.933                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:40.933              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:40.933              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:44:40.933                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:41.935              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:41.935              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:41.935              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:41.935              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:41.935              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:44:41.935                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:41.936              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:41.936              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:41.936              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:41.936                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:41.936              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:41.936              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:44:41.936                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:42.946              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:42.946              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:42.946              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:42.946              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:42.946              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:42.947                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:42.947              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:42.947              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:42.947              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:42.947                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:42.947              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:42.947              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:42.948                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:43.954              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:43.954              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:43.954              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:43.954              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:43.954              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:43.955                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:43.955              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:43.955              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:43.955              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:43.955                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:43.955              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:43.955              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:43.955                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:44.964              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:44.964              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:44.964              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:44.964              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:44.964              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:44:44.965                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:44.965              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:44.965              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:44.967              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:44.968                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:44.968              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:44.968              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:44:44.968                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:45.973              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:45.973              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:45.973              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:44:45.974                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:45.974                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:45.974              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:44:45.975                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:46.980              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:46.980              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:46.980              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:46.980              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:46.980              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:44:46.981                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:46.981              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:46.981              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:46.982              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:46.982                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:46.982              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:46.982              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:44:46.982                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:47.994              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:47.994              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:47.994              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:47.994              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:47.994              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:47.995                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:47.995              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:47.995              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:47.995              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:47.995                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:47.995              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:47.995              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:47.996                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:49.002                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:49.002              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:49.003                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:49.003              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:49.003              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:49.006                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:50.011              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:50.011              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:44:50.011              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:50.012              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:50.012              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:44:50.014                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:50.015              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:50.015              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:50.015              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:50.015                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:50.015              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:50.015              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:44:50.016                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:44:51.025                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:51.025              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:51.026              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:51.026                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:51.026              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:51.026              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:44:51.027                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:52.033              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:52.033              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:52.034              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:52.034              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:52.034              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:44:52.034                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:52.035              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:52.035              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:52.035              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:52.035                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:52.035              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:52.035              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:44:52.035                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:53.037              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:53.037              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:53.038                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:53.038                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:53.038              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:53.039                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:54.048              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:54.048              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:54.048              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:54.048              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:54.048              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:54.048                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:54.050              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:54.050              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:54.051              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:54.051                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:54.051              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:54.051              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:54.051                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:55.057              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:55.057              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:55.057              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:55.057              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:55.057              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:44:55.057                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:55.058              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:55.058              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:55.058              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:55.058                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:55.058              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:55.058              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:44:55.058                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:56.066              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:56.066              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:44:56.067                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:56.067                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:56.067              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:44:56.067                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:57.076              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:57.076              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:44:57.077                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:44:57.077                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:44:57.077              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:44:57.077                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:58.083              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:58.083              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:58.083              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:44:58.083              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:44:58.083              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:44:58.083                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:58.084              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:58.084              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:58.084              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:44:58.084                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:58.084              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:44:58.084              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:44:58.085                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:44:59.097              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:59.097              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:59.097              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:44:59.098              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:44:59.098              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:44:59.099                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:44:59.099              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:59.099              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:44:59.100              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:44:59.100                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:44:59.100              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:44:59.100              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:44:59.100                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:00.110              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:00.110              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:00.110              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:00.110              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:00.110              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:45:00.111                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:00.111              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:00.111              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:00.111              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:00.111                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:00.111              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:00.111              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:45:00.112                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:45:01.115                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:01.115                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:01.115              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:45:01.116                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:02.120              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:02.120              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:45:02.121                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:02.121                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:02.121              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:45:02.122                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:03.123              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:03.123              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:03.123              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:03.123              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:03.123              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:45:03.124                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:03.124              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:03.124              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:03.124              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:03.124                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:03.124              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:03.124              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:45:03.124                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:04.128              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:04.128              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:04.128              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:04.128              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:04.128              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:45:04.128                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:04.129              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:04.129              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:04.129              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:04.129                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:04.129              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:04.129              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:45:04.129                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:45:05.132                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:05.132              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:05.133                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:05.133              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:05.133              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:45:05.133                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:06.135              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:06.135              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:45:06.136                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:06.136                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:06.136              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:45:06.136                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:07.139              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:07.139              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:07.139              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:07.139              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:07.139              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:45:07.140                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:07.140              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:07.140              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:07.140              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:07.140                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:07.140              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:07.140              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:45:07.140                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:08.122     sshd_session.1741537378..0                 slog*     0  <38>Dec 14 21:45:08 sshd-session[1741537378-1]: Disconnected from user root 10.0.2.2 port 50071
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:45:08.143                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:08.143              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:08.144              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:08.144                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:08.144              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:08.144              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:45:08.144                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:08.329     sshd_session.1741586500..1                 slog*     0  <38>Dec 14 21:45:08 sshd-session[1741586500-1]: Accepted publickey for root from 10.0.2.2 port 50072 ssh2: ED25519 SHA256:/Nw5hfo7s0iQrjrGFE2P6FxM0l+26ajJFWQoaR9f9TM
+Dec 14 21:45:08.454        sshd_session.1741598818                 slog*     0  <38>Dec 14 21:45:08 sshd-session[1741598818-1]: Received disconnect from 10.0.2.2 port 50072:11: disconnected by user
+Dec 14 21:45:08.456     sshd_session.1741598818..0                 slog*     0  <38>Dec 14 21:45:08 sshd-session[1741598818-1]: Disconnected from user root 10.0.2.2 port 50072
+Dec 14 21:45:08.632     sshd_session.1741660283..1                 slog*     0  <38>Dec 14 21:45:08 sshd-session[1741660283-1]: Accepted publickey for root from 10.0.2.2 port 50073 ssh2: ED25519 SHA256:/Nw5hfo7s0iQrjrGFE2P6FxM0l+26ajJFWQoaR9f9TM
+Dec 14 21:45:08.935                 slm.1742090266                  low*     0  slm: [COMMAND] startup 'all'
+Dec 14 21:45:08.935                 slm.1742090266                  low      0  slm: Component 'server': Mark active
+Dec 14 21:45:08.935                 slm.1742090266                  low      0  slm: Component 'client': Mark active
+Dec 14 21:45:08.935                 slm.1742090266                  low      0  slm: Component 'control': Mark active
+Dec 14 21:45:08.935                 slm.1742090266                  low      0  slm: [START] Component 'server'
+Dec 14 21:45:08.937                 slm.1742090266                  low      0  slm: [WAITFOR] Component 'server'
+Dec 14 21:45:09.038                 slm.1742090266                  low      0  slm: [WAITFOR] Component 'server'
+Dec 14 21:45:09.038                 slm.1742090266                  low      0  slm: [START] Component 'client'
+Dec 14 21:45:09.040                 slm.1742090266                  low      0  slm: [START] Component 'control'
+Dec 14 21:45:09.149              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:09.149              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:09.149              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:09.150              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:09.150              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:45:09.150                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:09.150              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:09.150              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:09.150              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:09.151                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:09.151              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:09.151              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:45:09.151                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:10.112                 slm.1742090266                  low      0  slm: [COMMAND] restart 'server'
+Dec 14 21:45:10.112                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.112                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.156              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:10.156              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:8]: 
+Dec 14 21:45:10.156              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:8]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:10.157              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:8]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:10.157              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:8]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:45:10.157                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:10.157              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:10.157              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:10.158              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:10.158                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:10.158              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:10.158              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:45:10.158                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:10.223                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.223                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.326                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.326                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.363                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.363                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.471                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.471                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.572                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.572                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.614                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.614                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.715                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.715                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.823                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.823                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.872                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.872                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:10.973                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:10.973                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:11.074                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.074                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:11.123                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.123                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:11.160              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:11.160              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:11.160              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:11.160              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:11.160              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:45:11.161                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:11.161              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:11.161              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:11.161              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:11.162                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:11.162              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:11.162              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:45:11.162                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:11.224                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.224                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:11.240                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.240                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:11.240                 slm.1742090266                  low      0  slm: [DEATH] Component 'client'
+Dec 14 21:45:11.341                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.447                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.549                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.592                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.693                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.795                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.844                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:11.946                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.047                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.095                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.164              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:12.164              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:12.165              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:12.165              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:12.165              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:45:12.165                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:12.166              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:12.166              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:12.166              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:12.166                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:12.166              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:12.166              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:45:12.166                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:12.198                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.299                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.346                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.383                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:12.383                 slm.1742090266                  low      0  slm: [DEATH] Component 'server'
+Dec 14 21:45:12.383                 slm.1742090266                  low      0  slm: [START] Component 'server'
+Dec 14 21:45:12.384                 slm.1742090266                  low      0  slm: [WAITFOR] Component 'server'
+Dec 14 21:45:12.519                 slm.1742090266                  low      0  slm: [WAITFOR] Component 'server'
+Dec 14 21:45:12.520                 slm.1742090266                  low      0  slm: [START] Component 'client'
+Dec 14 21:45:13.176              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:13.176              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:13.176              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:45:13.177                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:13.177                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:13.177              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:45:13.177                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:14.180              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:14.180              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:14.180              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:14.180              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:14.180              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:45:14.181                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:14.181              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:14.181              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:14.181              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:14.182                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:14.182              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:14.182              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:45:14.182                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:45:15.184                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:15.184              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:15.185              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:15.185                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:15.185              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:15.185              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:45:15.185                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: [COMMAND] stop 'all'
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: Component 'control': Mark inactive (stop command)
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: Component 'client': Mark inactive (stop command)
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: Component 'server': Mark inactive (stop command)
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:15.594                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [COMMAND] stop 'control'
+Dec 14 21:45:15.695                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.750                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:15.750                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.750                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.750                 slm.1742090266                  low      0  slm: [COMMAND] stop 'client'
+Dec 14 21:45:15.766                 slm.1742090266                  low      0  slm: [STOP] Component 'client'
+Dec 14 21:45:15.766                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.766                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.766                 slm.1742090266                  low      0  slm: [DEATH] Component 'client'
+Dec 14 21:45:15.766                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.791                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.791                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.791                 slm.1742090266                  low      0  slm: [COMMAND] stop 'server'
+Dec 14 21:45:15.796                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.796                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.796                 slm.1742090266                  low      0  slm: [COMMAND] shutdown 'all'
+Dec 14 21:45:15.897                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.897                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:15.952                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:15.953                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.025                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.025                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.126                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.126                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.187              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:16.187              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:16.187              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:16.187              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:16.187              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:45:16.188                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:16.188              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:16.188              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:16.188              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:16.188                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:16.188              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:16.188              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:45:16.188                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:16.203                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.203                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.277                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.277                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.380                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.380                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.455                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.455                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.553                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.553                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.655                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.655                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.706                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.706                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.804                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.804                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.905                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.905                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.939                 slm.1742090266                  low      0  slm: [STOP] Component 'control'
+Dec 14 21:45:16.939                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.939                 slm.1742090266                  low      0  slm: [DEATH] Component 'control'
+Dec 14 21:45:16.939                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.956                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.985                 slm.1742090266                  low      0  slm: [STOP] Component 'server'
+Dec 14 21:45:16.985                 slm.1742090266                  low      0  slm: [DEATH] Component 'server'
+Dec 14 21:45:16.985                 slm.1742090266                  low      0  slm: [TERMINATE]
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:45:17.193                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:17.193                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:17.193              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:45:17.193                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:18.151 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi*     0  plms: Starting module all
+Dec 14 21:45:18.151 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Starting component server
+Dec 14 21:45:18.196              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:18.196              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:18.196              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:18.196              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:18.196              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:45:18.197                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:18.197              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:18.197              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:18.197              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:18.197                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:18.197              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:18.197              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:45:18.197                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:18.253 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component server started
+Dec 14 21:45:18.253 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Starting component control
+Dec 14 21:45:18.253 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Starting component client
+Dec 14 21:45:18.254 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component control started
+Dec 14 21:45:18.254 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component client started
+Dec 14 21:45:19.200              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:19.200              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:19.200              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:19.200              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:19.200              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:45:19.201                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:19.201              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:19.201              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:19.201              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:19.201                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:19.201              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:19.201              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:45:19.201                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:19.478 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Stopping component control
+Dec 14 21:45:20.208              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:20.208              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:20.208              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:20.208              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:20.208              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d2d860
+Dec 14 21:45:20.209                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:20.209              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:20.209              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:20.209              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:20.209                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:20.209              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:20.209              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d34870
+Dec 14 21:45:20.210                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:20.546 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Death action on task control/main: pid 1746079866
+Dec 14 21:45:20.546 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component control stopped, stop reason = STOPPED_BY_SESSION
+Dec 14 21:45:20.546 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Stopping component server
+Dec 14 21:45:21.212              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:21.212              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d2d860
+Dec 14 21:45:21.213                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:21.213                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:21.213              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d34870
+Dec 14 21:45:21.214                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:21.685 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Death action on task server/main: pid 1746018422
+Dec 14 21:45:21.685 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component server stopped, stop reason = RESTART
+Dec 14 21:45:21.685 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Starting component server
+Dec 14 21:45:21.787 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component server started
+Dec 14 21:45:21.787 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Starting component control
+Dec 14 21:45:21.788 qshift_plms_1741705314.1746002001 qshift_plms_1741705314.hi      0  plms: Component control started
+Dec 14 21:45:22.215              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:22.215              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:22.215              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:22.215              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:22.215              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d2d860
+Dec 14 21:45:22.216                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:22.216              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:22.216              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:22.216              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d851d0 
+Dec 14 21:45:22.216                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:22.216              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d851d0
+Dec 14 21:45:22.216              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d851d0, 1bc8d34870
+Dec 14 21:45:22.217                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:23.229              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:23.229              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:23.229              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d87e30 
+Dec 14 21:45:23.229              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d87e30
+Dec 14 21:45:23.229              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d87e30, 1bc8d2d860
+Dec 14 21:45:23.230                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:23.230              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:23.230              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:23.230              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d77c50 
+Dec 14 21:45:23.231                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:23.231              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d77c50
+Dec 14 21:45:23.231              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d77c50, 1bc8d34870
+Dec 14 21:45:23.231                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6
+Dec 14 21:45:24.233              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:24.233              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:24.233              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d7a8b0 
+Dec 14 21:45:24.233              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d7a8b0
+Dec 14 21:45:24.233              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d7a8b0, 1bc8d2d860
+Dec 14 21:45:24.233                 io_sock.188432          main_buffer     34  iousb0: <io-usb-otg> on QNX
+Dec 14 21:45:24.234              io_usb_otg.307222           io-usb-otg     12  usbdi_client_connect(62)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:24.234              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_connect(53)[tid:5]: 
+Dec 14 21:45:24.234              io_usb_otg.307222           io-usb-otg     12  usbdi_resmgr_connect(313)[tid:5]: usbdi_resmgr_connect: pid 188432 usbdi_client 1bc8d825e0 
+Dec 14 21:45:24.234                 io_sock.188432          main_buffer     34  iousb0: IOUSB rw connect failed
+Dec 14 21:45:24.234              io_usb_otg.307222           io-usb-otg     12  usbdi_client_disconnect(102)[tid:5]: pid 188432 proc=io-sock 188432 usbdi_client 1bc8d825e0
+Dec 14 21:45:24.234              io_usb_otg.307222           io-usb-otg     12  usbdi_sci1xx_disconnect(118)[tid:5]: usbdi_client 0x1bc8d825e0, 1bc8d34870
+Dec 14 21:45:24.235                 io_sock.188432          main_buffer     34  device_attach: iousb0 attach returned 6

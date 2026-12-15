@@ -34,8 +34,8 @@ Converters translate syntax. QShift's oracle is independent of its translator (o
 ## Capabilities and Constraints
 
 - Commands: `convert`, `obligations`, `verify --guest | --replay`, `--report`; exit codes 0 / 2 / 3.
-- Obligations today: restart(server). Kinds: started_before, term_before, relaunched, start_after, untouched. Crash (`kill -9`) is in progress.
-- Traces: event order, PIDs, liveness; timestamps being added. QShift does not claim real-time timing guarantees.
+- Operations: restart and crash (`kill -9`). Kinds: started_before, term_before, relaunched, start_after, untouched.
+- Traces: event order, PIDs, liveness, QNX monotonic timestamps. The verdict uses order, PIDs and liveness; times are reported, never claimed as real-time guarantees.
 - Not a safety-certification artefact; fixture processes stand in for real services.
 - Terminology: SLM, QPLMS (`plms`, `plmsctrl`), session vs stateless dependency, component, obligation, trace, evidence bundle, ledger.
 

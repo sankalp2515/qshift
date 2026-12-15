@@ -200,8 +200,9 @@
               y2={ty(l.comp, side)}
               class="life {side}"
             />
-            {#if !l.open || rs.step >= rs.total}
-              <text x={x1 + 10} y={ty(l.comp, side) + (side === "slm" ? -6 : 13)} class="pid {side}">{l.pid}</text>
+            {#if (!l.open || rs.step >= rs.total) && x2 - x1 > 110}
+              <!-- the pid sits mid-lifeline, away from the event columns where the routes cross -->
+              <text x={(x1 + x2) / 2} y={ty(l.comp, side) + (side === "slm" ? -6 : 14)} text-anchor="middle" class="pid {side}">{l.pid}</text>
             {/if}
           {/if}
         {/each}
@@ -246,7 +247,7 @@
           {#if c.gap && shown(c.index)}
             {@const x = colX(c.index)}
             {@const y = ty(c.component, c.gap)}
-            <g class="gap" class:moved={!c.blame.length} class:pulse={rs.step - 1 === c.index}>
+            <g class="gap" class:moved={!c.blame.length} class:pulse={rs.playing && rs.step - 1 === c.index}>
               <title>{c.blame.length ? `${c.gap === "plms" ? "QPLMS" : "SLM"} made no ${c.kind} for ${c.component} here (${c.blame.join(", ")})` : `${c.gap === "plms" ? "QPLMS" : "SLM"} made this ${c.kind} for ${c.component} at a different position. No check depends on this order.`}</title>
               <circle cx={x} cy={y} r={c.blame.length ? 9 : 6} class="ring" />
               {#if c.blame.length}
@@ -270,6 +271,17 @@
       {/if}
     </svg>
   </div>
+
+  {#if rs.timed}
+    {@const rec = { slm: m.traces?.slm?.recovery_ms ?? null, plms: m.traces?.plms?.recovery_ms ?? null }}
+    <p class="timing">
+      <span class="k">Last START after {m.operation.op}({m.operation.target})</span>
+      {#each SIDES as s}
+        <span class="v {s}"><span class="mono">{LABEL[s]}</span> {rec[s] != null ? `${rec[s]!.toFixed(1)} ms` : "no START after the operation"}</span>
+      {/each}
+      <span class="note">QNX monotonic clock on the capture target. Information only: the verdict rests on order, PIDs and liveness.</span>
+    </p>
+  {/if}
 
   <div class="foot">
     <ul class="legend" aria-label="Legend">
@@ -329,6 +341,26 @@
   .play {
     min-width: 92px;
     justify-content: center;
+  }
+  .timing {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--s1) var(--s4);
+    margin: 0;
+    font-size: var(--t-sm);
+    color: var(--ink-2);
+  }
+  .timing .k {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .timing .v .mono {
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .timing .note {
+    flex-basis: 100%;
   }
   .now {
     display: flex;
@@ -440,8 +472,11 @@
     stroke: color-mix(in srgb, var(--plms) 30%, transparent);
   }
   .pid {
-    font: 500 9.5px var(--font-data);
-    text-anchor: start;
+    font: 500 10px var(--font-data);
+    paint-order: stroke;
+    stroke: var(--sheet);
+    stroke-width: 5px;
+    stroke-linejoin: round;
   }
   .pid.slm {
     fill: var(--slm);
@@ -528,13 +563,13 @@
     stroke-linecap: round;
   }
   .gap.pulse .ring {
-    animation: press 600ms var(--ease) both;
+    animation: press 240ms var(--ease-out) both;
     transform-box: fill-box;
     transform-origin: center;
   }
   @keyframes press {
     from {
-      transform: scale(1.8);
+      transform: scale(1.15);
       opacity: 0;
     }
     to {

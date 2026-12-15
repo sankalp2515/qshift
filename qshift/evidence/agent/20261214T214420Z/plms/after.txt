@@ -1,0 +1,4 @@
+plmsctrl: 	 component             	 status               	 pid 
+plmsctrl: 	 server                	 STARTED              	 1757741079 
+plmsctrl: 	 client                	 STARTED              	 1757778018 
+plmsctrl: 	 control               	 STARTED              	 1756758125 

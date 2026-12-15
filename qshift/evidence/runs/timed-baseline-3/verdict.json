@@ -1,0 +1,128 @@
+{
+  "details": {
+    "plms": {
+      "O1": {
+        "events": [
+          1,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 1, client at line 3"
+      },
+      "O2": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(server) before initial START(control); observed server at line 1, control at line 2"
+      },
+      "O3": {
+        "events": [
+          1,
+          6,
+          7
+        ],
+        "observed": "replaced pid 1962274849 with live pid 1962536992"
+      },
+      "O4": {
+        "events": [
+          5,
+          6
+        ],
+        "observed": "expected old PID TERM(client) before old PID TERM(server); observed client at line 5, server at line 6"
+      },
+      "O5": {
+        "events": [
+          3,
+          5,
+          8
+        ],
+        "observed": "replaced pid 1962299427 with live pid 1962582052"
+      },
+      "O6": {
+        "events": [
+          7,
+          8
+        ],
+        "observed": "expected new PID START(client) after new PID START(server); observed client at line 8, server at line 7"
+      },
+      "O7": {
+        "events": [
+          2
+        ],
+        "observed": "kept pid 1962299426"
+      }
+    },
+    "slm": {
+      "O1": {
+        "events": [
+          1,
+          3
+        ],
+        "observed": "expected initial START(server) before initial START(client); observed server at line 1, client at line 3"
+      },
+      "O2": {
+        "events": [
+          1,
+          2
+        ],
+        "observed": "expected initial START(server) before initial START(control); observed server at line 1, control at line 2"
+      },
+      "O3": {
+        "events": [
+          1,
+          6,
+          7
+        ],
+        "observed": "replaced pid 1961484321 with live pid 1961742368"
+      },
+      "O4": {
+        "events": [
+          5,
+          6
+        ],
+        "observed": "expected old PID TERM(client) before old PID TERM(server); observed client at line 5, server at line 6"
+      },
+      "O5": {
+        "events": [
+          3,
+          5,
+          8
+        ],
+        "observed": "replaced pid 1961525282 with live pid 1961807908"
+      },
+      "O6": {
+        "events": [
+          7,
+          8
+        ],
+        "observed": "expected new PID START(client) after new PID START(server); observed client at line 8, server at line 7"
+      },
+      "O7": {
+        "events": [
+          2
+        ],
+        "observed": "kept pid 1961525283"
+      }
+    }
+  },
+  "equivalent": true,
+  "plms": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS",
+    "O5": "PASS",
+    "O6": "PASS",
+    "O7": "PASS"
+  },
+  "reasons": [],
+  "slm": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS",
+    "O5": "PASS",
+    "O6": "PASS",
+    "O7": "PASS"
+  }
+}

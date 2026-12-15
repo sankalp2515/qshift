@@ -25,4 +25,4 @@ Rule for every claim: it must be visible on screen at the moment it is said.
 ## Honesty lines (keep them true)
 - "Real QNX 8.0 target": the VirtualBox guest, `QNX qshift 8.0.0 ... x86_64`, shown on screen.
 - "Probe processes": say probe, never "your services".
-- Do not claim timing guarantees, certification, or users.
+- Do not claim timing guarantees, certification, or users. Measured recovery times may be shown only with the label "VirtualBox guest, information only".

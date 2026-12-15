@@ -5,7 +5,7 @@ Python 3.10+, standard library only (optional `anthropic` for `assist.py`). Ever
 ## Ownership
 | Module | Owner |
 |---|---|
-| `slm.py`, `emit.py`, `rules.yaml` (stored as `rules.json` for stdlib-only loading), `lint.py`, `obligations.py`, `model.py`, `report.py`, `studio.py`, `cli.py`, `assist.py`, `web/` (UI source), `qshift/ui/app.html` (built UI) | Claude |
+| `slm.py`, `emit.py`, `rules.yaml` (stored as `rules.json` for stdlib-only loading), `lint.py`, `obligations.py`, `model.py`, `report.py`, `studio.py`, `mcp.py`, `cli.py`, `assist.py`, `web/` (UI source), `qshift/ui/app.html` (built UI) | Claude |
 | `target.py`, `verdict.py`, `fixture/*`, `examples/*`, `tests/test_verdict.py`, `tests/test_target.py` | Codex |
 
 Don't edit the other owner's files. Ask in `hack/COLLAB.md`.
@@ -87,3 +87,7 @@ One dict feeds the HTML report, Studio and `verify --json`. Keys: `source` (slm,
 
 ## Progress (Codex K2)
 `target.run(..., progress=None)`: `progress(stage, detail)` per stage. Stage names: connect, upload, slm.start, slm.ready, slm.op, slm.collect, slm.stop, plms.start, plms.ready, plms.op, plms.collect, plms.stop, download, done. The CLI and Studio detect the parameter by signature, so either side can land first.
+
+## Agent provenance (`agent.json`, written by `qshift mcp`)
+
+`qshift_verify` writes `agent.json` next to `run.json`: `{author: "agent", via: "MCP", client, rationale, submitted}`. `model.build` copies it to `model.provenance`, and the report shows it as "Config author". It records who proposed the config. It never affects the verdict.

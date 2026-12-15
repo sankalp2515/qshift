@@ -1,0 +1,3 @@
+# Preserve the captured bytes used by the SHA-256 manifest across checkouts.
+**/slm/* -text
+**/plms/* -text

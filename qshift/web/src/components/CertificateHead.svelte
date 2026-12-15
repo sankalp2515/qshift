@@ -53,6 +53,15 @@
         {/if}
       </span>
     </div>
+    {#if model.provenance}
+      <div class="f full">
+        <span class="field-label">Config author</span>
+        <span class="v">
+          AI agent via {model.provenance.via}{model.provenance.client ? ` (${model.provenance.client})` : ""}:
+          <q>{(model.provenance.rationale ?? "").replace(/[.\s]+$/, "")}</q>. The agent proposed this config; the verdict above comes only from the traces captured on QNX.
+        </span>
+      </div>
+    {/if}
   </div>
 
   <div class="seal {state}">
@@ -97,6 +106,16 @@
   .f.wide2 {
     grid-column: span 2;
     border-bottom: 0;
+  }
+  .f.full {
+    grid-column: 1 / -1;
+    border-right: 0;
+    border-bottom: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .f.full .v {
+    white-space: normal;
+    font-weight: 500;
   }
   h1 {
     font-size: var(--t-2xl);

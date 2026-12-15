@@ -93,10 +93,8 @@
   }
   figcaption {
     padding: 8px 12px;
-    font-size: 0.6875rem;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 0.8125rem;
+    font-weight: 500;
     color: var(--ink-3);
     border-bottom: 1px solid var(--rule-strong);
   }

@@ -1,0 +1,58 @@
+name: QShift tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.12"]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: qshift
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e . pytest
+      - run: python -m pytest -q
+      - name: Check real replay verdicts and capture digests
+        shell: python
+        run: |
+          import subprocess
+          import sys
+          from qshift.verdict import verify_digests
+
+          cases = (
+              ("real-baseline", "session-client", [], 0),
+              ("real-mutated", "session-client", [], 2),
+              ("real-kill-baseline", "session-client", ["--op", "kill"], 0),
+              ("real-pathname-chain-baseline", "pathname-chain", ["--target", "driver"], 0),
+              ("real-pathname-chain-mutated", "pathname-chain", [
+                  "--target", "driver", "--plms", "evidence/real-pathname-chain-mutated/plms/config.cfg",
+              ], 2),
+              ("real-repair-backoff-baseline", "repair-backoff", ["--op", "kill"], 0),
+              ("real-repair-backoff-mutated", "repair-backoff", [
+                  "--op", "kill", "--plms", "evidence/real-repair-backoff-mutated/plms/config.cfg",
+              ], 2),
+          )
+          for name, example, options, expected in cases:
+              evidence = f"evidence/{name}"
+              status = subprocess.call([
+                  sys.executable, "-m", "qshift", "verify",
+                  f"examples/{example}/slm.xml", "--replay", evidence, *options,
+              ])
+              if status != expected:
+                  sys.exit(f"{name}: expected exit {expected}, got {status}")
+              problems = verify_digests(evidence)
+              if problems:
+                  sys.exit("\n".join(problems))
+              print(f"{name}: exit {status}, digests verified")
