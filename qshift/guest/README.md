@@ -58,7 +58,7 @@ bash qshift/guest/put-tools.sh
 ## What `put-tools.sh` checks (acceptance for B04 and B09)
 1. SSH works, the guest says `QNX` and the user is root.
 2. `plms`, `plmsctrl` and `libplms.so.1` are copied to `/data/qshift/bin`. `slm` and `slmctl` are copied only if the image lacks them.
-3. `uname -a`, the four tool paths and the free space on `/data` are written to `qshift/guest/last-check.txt`. This becomes evidence for the README's environment block.
+3. `uname -a`, the four tool paths and the free space on `/data` are written to `qshift/guest/last-check.txt` on your machine (kept out of Git).
 4. `plms -d` dry-runs the config QShift generates for the session-client example. If `plms` rejects it, we fix the emitter (B09).
 
 Then run the real check. `qshift verify` takes an SSH alias, so put the key and cipher in `~/.ssh/config` (we use `Host qshift-qnx` with HostName 127.0.0.1, Port 2222, User root, IdentityFile ~/.ssh/qshift_qnx, Ciphers aes128-ctr, MACs hmac-sha2-256):
@@ -70,7 +70,7 @@ python -m qshift verify examples/session-client/slm.xml --guest qshift-qnx --por
 - `mkqnximage` refuses a non-empty folder, and `--build` wipes `/data`. Run `put-tools.sh` again after any rebuild.
 - `/data` is small (about 60 MB). The QPLMS files are well under 1 MB.
 - Use `$HOME`, not `~`, after `--ssh-ident=`. Keep SDP paths free of spaces.
-- One WSL tutorial saw the stock `sshd` crash at boot. Rearview-guard did not. If SSH fails, use the QEMU console (a root shell) and see `hack/research/qnx-access.md`, section 5.
+- One WSL tutorial saw the stock `sshd` crash at boot. Rearview-guard did not. If SSH fails, use the QEMU console (a root shell), check `slog2info | grep sshd`, and start `sshd` again.
 - Rearview-guard saw QEMU grow the `.vmdk` descriptor on each boot until `/system` failed to mount. If that happens, restore the descriptor from a backup copy.
 - Rearview-guard reports that its SDP had no QPLMS examples, so it checked its config syntax with `plms -d`. We do the same.
 - `plms -d` prints only "parsing failed". The real reason is in `slog2info | grep plms` on the guest. That's how we found that `term_timeout` must be a bare number and sequence entries must be quoted (fixed in `emit.py`, 14 Dec).

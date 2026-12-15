@@ -1,7 +1,0 @@
-{
-  "author": "agent",
-  "via": "MCP",
-  "client": "claude-code 2.1.319",
-  "rationale": "Baseline check of the integrator's hand-migrated config, unchanged, for restart(server) recovery equivalence.",
-  "submitted": "2026-12-14T21:44:14+00:00"
-}

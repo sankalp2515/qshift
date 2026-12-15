@@ -1,14 +1,6 @@
-# QShift internal contracts (shared by Claude and Codex)
+# QShift module contracts
 
 Python 3.10+, standard library only (optional `anthropic` for `assist.py`). Every module is importable as `qshift.<name>`. All JSON is UTF-8 with sorted keys and 2-space indent.
-
-## Ownership
-| Module | Owner |
-|---|---|
-| `slm.py`, `emit.py`, `rules.yaml` (stored as `rules.json` for stdlib-only loading), `lint.py`, `obligations.py`, `model.py`, `report.py`, `studio.py`, `mcp.py`, `cli.py`, `assist.py`, `web/` (UI source), `qshift/ui/app.html` (built UI) | Claude |
-| `target.py`, `verdict.py`, `fixture/*`, `examples/*`, `tests/test_verdict.py`, `tests/test_target.py` | Codex |
-
-Don't edit the other owner's files. Ask in `hack/COLLAB.md`.
 
 ## IR (`qshift.slm.parse(path) -> System`)
 ```python
@@ -50,7 +42,7 @@ Kinds (verdict.py must implement all):
 | `start_after` | subject, other, phase=`after_marker` | START(subject, new) after START(other, new) |
 | `untouched` | subject, phase=`after_marker` | no TERM and no START for subject after the marker; the original pid is alive |
 
-## Trace format (produced on the guest by the fixture, unchanged from `experiments/qplms-restart`)
+## Trace format (produced on the guest by the fixture)
 Optional 4th column (15 Dec): monotonic milliseconds as a decimal, on any line including the marker (`RESTART\t\t\t1234.5`). All readers accept 3 or 4 columns; `verdict.py` ignores time.
 `events.tsv`: one event per line, `EVENT\tcomponent\tpid` with EVENT in START|TERM, plus a single line `RESTART` (or `KILL`) as the operation marker.
 `liveness.txt`: lines `component pid alive|dead`.
@@ -82,11 +74,11 @@ evidence/<run-id>/
 ## View model (`qshift.model.build(...) -> dict`, schema 1)
 One dict feeds the HTML report, Studio and `verify --json`. Keys: `source` (slm, plms, plms_generated, plms_edited), `components`, `ledger`, `counts`, `lint`, `operation`, `obligations`, `verdict`, `headline` (state, title, sentence, failing), `run` (run.json as captured), `traces` (per side: events with line/kind/component/pid/t, liveness, files, truncated), `integrity` (digests from `run.json.files`), `evidence`. TypeScript mirror: `web/src/lib/types.ts`.
 
-## Optional run.json fields the UI reads (15 Dec, Codex K3)
+## Optional run.json fields the UI reads
 `host = {"sdp_path", "qconfig", "packages": {name: version}}` and `files = {"slm/events.tsv": "<sha256>", ...}`. Both optional; the report says so when they are absent.
 
-## Progress (Codex K2)
-`target.run(..., progress=None)`: `progress(stage, detail)` per stage. Stage names: connect, upload, slm.start, slm.ready, slm.op, slm.collect, slm.stop, plms.start, plms.ready, plms.op, plms.collect, plms.stop, download, done. The CLI and Studio detect the parameter by signature, so either side can land first.
+## Progress
+`target.run(..., progress=None)`: `progress(stage, detail)` per stage. Stage names: connect, upload, slm.start, slm.ready, slm.op, slm.collect, slm.stop, plms.start, plms.ready, plms.op, plms.collect, plms.stop, download, done. The CLI and Studio detect the parameter by signature.
 
 ## Agent provenance (`agent.json`, written by `qshift mcp`)
 

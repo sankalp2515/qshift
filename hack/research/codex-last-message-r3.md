@@ -1,3 +1,0 @@
-Wrote the 22-line [round 3 report](<E:/Codex Projects/QNX/hack/research/codex-round3.md>) and voted **C**. The demo checks whether an SLM-to-QPLMS migration preserves restart order on QNX, then changes one dependency to show the check fail.
-
-I verified rearview-guard’s reported use of PLMS with the free SDP licence. QNX’s user guide identifies QPLMS as safety-certified. I couldn’t independently verify Safety Island’s use or find a public certified-component list that includes SLM. [rearview-guard README](https://github.com/Yeahoon-Kim/rearview-guard/blob/main/README.md) · [QPLMS user guide](https://qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_overview.html)

@@ -1,3 +1,0 @@
-control 290799712 alive
-client 291508309 alive
-server 291487811 alive

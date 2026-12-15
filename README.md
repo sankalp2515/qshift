@@ -20,9 +20,9 @@
 
 ## The problem
 
-QNX has deprecated HAF and HAM in favour of **QPLMS**, its safety-certified process launcher, and its [migration guide](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_migration_guide.html) moves process launch from SLM to `plms`. Teams will rewrite their startup configs by hand.
+In our recorded QNX 8.0 run, the server restarted and the client did not. Under a hand-migrated QPLMS config, client PID `1964118051` kept running straight through `restart(server)`, while SLM stopped the client and started a new one. The config booted cleanly, nothing crashed, and no startup check would flag it. A client that outlives its server like this may be left holding a stale session or connection.
 
-The dangerous mistakes don't break startup. They break **recovery**. Write `stateless` where SLM meant `session`, and the system boots cleanly. After the server restarts, the client keeps its old process and its dead session. Nothing crashes, and the fault turns up on the bench or in the vehicle.
+QPLMS is the safety-certified process launcher in QNX SDP 8.0, and QNX's [migration guide](https://www.qnx.com/developers/docs/8.0/com.qnx.doc.plms/topic/plms_migration_guide.html) describes moving process launch from HAF/HAM, boot scripts and SLM to `plms`. Teams that make this move rewrite their startup configs by hand, and recovery is the part a boot test never exercises.
 
 ## What QShift does
 
@@ -50,7 +50,7 @@ python -m qshift studio
 # the local workbench, in your browser
 ```
 
-With your own QNX 8.0 guest (setup in [`qshift/guest/README.md`](qshift/guest/README.md)):
+With your own QNX 8.0 guest (setup in [`qshift/guest/README.md`](qshift/guest/README.md)). Live runs build the probe helper with `qcc`, so run them from a QNX SDP shell (`qnxsdp-env.bat` on Windows, `source qnxsdp-env.sh` on Linux):
 
 ```sh
 python -m qshift verify examples/session-client/slm.xml --guest qshift-qnx --report report.html
@@ -86,7 +86,10 @@ The oracle is independent of the translator. If the converter is wrong, the chec
 | [Repair backoff, as generated](https://sankalp2515.github.io/qshift/reports/repair-backoff-baseline.html) | `kill -9` server | EQUIVALENT, 7 of 7 |
 | [Repair backoff, repair set to NONE](https://sankalp2515.github.io/qshift/reports/repair-backoff-mutated.html) | `kill -9` server | NOT EQUIVALENT, O3 to O6 |
 
-Each run records the guest's `uname` (`QNX qshift 8.0.0 x86pc x86_64`), the SDP package versions (`qplms` 2.0.1.00009, `base.slm` 0.0.1.00135) and a SHA-256 for every captured file. A replay re-checks every digest.
+Each run records the guest's `uname` (`QNX qshift 8.0.0 x86pc x86_64`), the SDP package versions (`qplms` 2.0.1.00009, `base.slm` 0.0.1.00135) and a SHA-256 for every captured file.
+
+- **Native QNX log check.** The probe helper writes every START and TERM to the QNX system log through `slog2_register`/`slog2f`. On runs that capture it, the verdict requires the `slog2` records to match the probe trace (kind, component, PID, order); any mismatch makes the result UNVERIFIED (exit 3).
+- **Integrity is reported separately.** A replay re-hashes every captured file and reports the SHA-256 result in the report header and the `--json` `integrity` field. The exit code (0, 2 or 3) is the recovery verdict only.
 
 **QNX tools driven:** `slm`, `slmctl`, `plms` (dry run and launch), `plmsctrl`, `pidin`, `slog2info`, `kill -9`. The probe's timestamps come from `clock_gettime(CLOCK_MONOTONIC)` in [`qshift/fixture/qts.c`](qshift/fixture/qts.c), built with `qcc`. The full list, with every file and function, is in [Where QNX is used](qshift/README.md#where-qnx-is-used).
 
@@ -96,7 +99,7 @@ Each run records the guest's `uname` (`QNX qshift 8.0.0 x86pc x86_64`), the SDP 
 cd qshift && python -m qshift mcp --guest qshift-qnx   # MCP over stdio; .mcp.json registers it for Claude Code
 ```
 
-The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift_runs` and `qshift_verify`. No tool lets an agent state a verdict. Each config an agent submits is stored with its rationale, and the report names the agent as the author. [`qshift/scripts/agent-demo/`](qshift/scripts/agent-demo) holds two real headless Claude Code runs. In the accepted run (`transcript-accepted.jsonl`), the agent verified the hand-migrated config on the guest (NOT EQUIVALENT: O4 to O7), changed exactly the two swapped dependency lines, citing SLM lines 10 and 16, and re-verified: EQUIVALENT, 7 of 7 under both supervisors. In an earlier run, the guest's baseline trace had a fixture glitch, and the agent refused to claim success.
+The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift_runs` and `qshift_verify`. No tool lets an agent state a verdict. Each config an agent submits is stored with its rationale, and the report names the agent as the author. [`qshift/scripts/agent-demo/`](qshift/scripts/agent-demo) holds the task and the transcript of a real headless Claude Code run (`transcript-accepted.jsonl`). The agent verified the hand-migrated config on the guest (NOT EQUIVALENT, [`evidence/agent/20261215T151551Z`](qshift/evidence/agent/20261215T151551Z)), changed exactly the two swapped dependency lines, citing SLM lines 10 and 16, and re-verified: EQUIVALENT, 7 of 7 under both supervisors ([`evidence/agent/20261215T151611Z`](qshift/evidence/agent/20261215T151611Z)).
 
 ## Repository
 
@@ -106,8 +109,6 @@ The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift
 | [`qshift/evidence/`](qshift/evidence/README.md) | The seven recorded QNX 8.0 runs |
 | [`qshift/site/`](qshift/site) | The landing page and one report per run (GitHub Pages) |
 | [`qshift/docs/codelab/`](qshift/docs/codelab/qshift-slm-to-qplms.md) | A step-by-step codelab |
-| `hack/` | Our hackathon working notes: research, decisions, pitch |
-| `docs/`, `experiments/`, `qnx-hackathon/` | Earlier exploration before QShift; not part of the submission |
 
 ## Limits, said plainly
 

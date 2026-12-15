@@ -1,9 +1,0 @@
-{
-  "criteria": {"Technological Implementation": 25, "Design": 25, "Potential Impact": 25, "Innovation & AI Creativity": 25, "Feasibility (51h)": 60, "Demo-ability": 40},
-  "internal": ["Feasibility (51h)", "Demo-ability"],
-  "options": {
-    "A. SLM readiness checker (current)": {"Technological Implementation": 2, "Design": 3, "Potential Impact": 2, "Innovation & AI Creativity": 2, "Feasibility (51h)": 5, "Demo-ability": 3},
-    "B. HAF-to-QPLMS recovery review (Codex pivot)": {"Technological Implementation": 3, "Design": 3, "Potential Impact": 3, "Innovation & AI Creativity": 4, "Feasibility (51h)": 2, "Demo-ability": 3},
-    "C. SLM-to-QPLMS migration + target equivalence proof": {"Technological Implementation": 4, "Design": 4, "Potential Impact": 4, "Innovation & AI Creativity": 4, "Feasibility (51h)": 3, "Demo-ability": 4}
-  }
-}

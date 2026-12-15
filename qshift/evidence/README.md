@@ -19,9 +19,7 @@ python -m qshift verify examples/session-client/slm.xml --replay evidence/real-m
 | [real-repair-backoff-baseline](real-repair-backoff-baseline) | `kill(server)` | Two-second SLM repair backoff mapped to QPLMS | Both supervisors recover server and client on the first attempt |
 | [real-repair-backoff-mutated](real-repair-backoff-mutated) | `kill(server)` | Server repair changed to NONE | QPLMS leaves the server dead and the client keeps its old PID |
 
-All three timed baseline repeats were equivalent. All three mutated repeats
-failed O4–O6 under QPLMS, while SLM passed every check. The four additional
-captures are under [runs](runs). The
+The accepted agent repair is the pair [agent/20261215T151551Z](agent/20261215T151551Z) (the hand-migrated config, NOT EQUIVALENT: QPLMS fails O4–O7 and keeps client PID 2022662174) and [agent/20261215T151611Z](agent/20261215T151611Z) (the agent's two-line fix, EQUIVALENT 7 of 7). Its transcript is [scripts/agent-demo/transcript-accepted.jsonl](../scripts/agent-demo/transcript-accepted.jsonl). The
 [pathname-chain](../examples/pathname-chain/README.md) and
 [repair-backoff](../examples/repair-backoff/README.md) examples document their
 configurations and mutations.

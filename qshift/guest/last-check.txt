@@ -1,9 +1,0 @@
-checked: 2026-12-15T13:04:49Z
-guest: qshift-qnx:2222
-sdp_root: /d/qnx800
-QNX qshift 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
-slm=/data/qshift/bin/slm
-slmctl=/data/qshift/bin/slmctl
-plms=/data/qshift/bin/plms
-plmsctrl=/data/qshift/bin/plmsctrl
-/dev/hd0t179              207504     26396    181108      13%  /data/          

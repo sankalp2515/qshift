@@ -1,5 +1,0 @@
-{
-  "consumer": "operator-display",
-  "producer": "sensor-service",
-  "pathname": "/dev/demo-sensor"
-}

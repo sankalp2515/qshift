@@ -99,7 +99,7 @@ def cmd_verify(args, color):
             if _accepts(target.run, "progress"):
                 extra["progress"] = lambda stage, detail: print(_c(f"  · {stage:<13} {detail}", DIM, color), file=info)
             target.run(evidence, Path(args.slm).read_text(encoding="utf-8"), cfg_text, guest=args.guest,
-                       port=args.port, key=args.key, op=args.op, **extra)
+                       port=args.port, key=args.key, op=args.op, target=args.target, **extra)
         except (RuntimeError, ValueError, OSError) as exc:
             print(_c(f"  could not run on {args.guest}:{args.port}: {exc}", RED, color), file=sys.stderr)
             print(_c("  UNVERIFIED: no trace was collected, so no verdict is given.", AMBER, color), file=sys.stderr)

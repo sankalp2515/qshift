@@ -26,6 +26,20 @@ class UnreachableGuestTest(unittest.TestCase):
         self.assertNotIn("Traceback", text)
 
 
+class LiveTargetTest(unittest.TestCase):
+    def test_verify_forwards_non_default_target_to_guest_runner(self):
+        chain = EXAMPLE.parent.parent / "pathname-chain" / "slm.xml"
+        with tempfile.TemporaryDirectory() as tmp, \
+                mock.patch.object(target, "run", side_effect=RuntimeError("stop before capture")) as run, \
+                contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+            code = cli.main(["--no-color", "verify", str(chain), "--guest", "root@qnx-test",
+                             "--target", "driver", "--evidence", tmp])
+
+        self.assertEqual(code, 3)
+        run.assert_called_once()
+        self.assertEqual(run.call_args.kwargs.get("target"), "driver")
+
+
 if __name__ == "__main__":
     unittest.main()
 

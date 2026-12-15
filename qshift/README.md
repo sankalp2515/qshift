@@ -29,7 +29,7 @@ python -m qshift studio            # the local workbench, opens in your browser
 | Target | QNX 8.0.0 x86_64 guest built with `mkqnximage --type=vbox`, run in VirtualBox 7.2.22 (QEMU and VMware routes in `guest/README.md`) |
 | Toolchain | Python 3.10+ standard library on the host; POSIX `sh` fixture on the target |
 | QNX services exercised | `slm`, `slmctl`, `plms`, `plmsctrl`, `slog2info` |
-| Evidence | Seven bundles in `evidence/` (see `evidence/README.md`): restart and crash cases on three example systems. `real-baseline` was EQUIVALENT in 3 of 3 runs and `real-mutated` NOT EQUIVALENT in 3 of 3 |
+| Evidence | Seven bundles in `evidence/` (see `evidence/README.md`): restart and crash cases on three example systems. plus the accepted agent repair pair in `evidence/agent/` |
 
 ## Why QNX, and why recovery order matters
 
@@ -50,7 +50,8 @@ QShift's verdict comes from QNX itself: both supervisors run on a QNX 8.0 target
 | Orderly shutdown and clean-up between cases: `slmctl "stop <comp>"` in reverse order, `plmsctrl -i <instance> shutdown`, `pidin arguments` to find any probe left behind | `fixture/guest-run.sh`, `stop_supervisor()`, `cleanup()` |
 | System log captured after each case: `slog2info` | `fixture/guest-run.sh`, end of `run_case()` → `slm/slog2.txt`, `plms/slog2.txt` |
 | Probe processes record `START` and `TERM` with their QNX PIDs, handling the supervisor's SIGTERM | `fixture/probe.sh`, `record()`, `on_term()` |
-| Monotonic timestamps from the QNX clock: `clock_gettime(CLOCK_MONOTONIC)`, built with `qcc -Vgcc_ntox86_64` | `fixture/qts.c`, `fixture/README.md` |
+| Native QNX logging and timestamps: the probe helper writes each START/TERM to the QNX system log with `slog2_register`/`slog2f` and stamps it with `clock_gettime(CLOCK_MONOTONIC)`; built with `qcc -Vgcc_ntox86_64 … -l slog2` | `fixture/qts.c`, `fixture/Makefile` |
+| The verdict cross-checks the QNX log: `slog2` records must match the probe trace (kind, component, PID, order), else UNVERIFIED | `qshift/verdict.py` `_check_slog2()` |
 | Host side: copy the fixture over ssh/scp, stream its progress, fetch the evidence back, and record the guest's `uname -a`, tool paths and the SDP package versions (`qplms`, `qplms.utils`, `base.slm`) | `qshift/target.py`, `run()`, `_read_guest()`, `_host_facts()` |
 | QPLMS config syntax and semantics, one rule per SLM element, each citing the QNX docs page it follows | `qshift/rules.json`, `qshift/emit.py` `convert()` |
 | SLM recovery semantics (session dependents are stopped and relaunched, stateless ones keep their process) | `qshift/obligations.py` `derive()` |
@@ -105,7 +106,7 @@ The guardrails are in code, not in a prompt:
 - The guest and evidence folder are fixed when the server starts, so an agent can't aim the harness at another host.
 - Each submitted config is stored with the agent's name and rationale (`agent.json`), and the report shows it under "Config author".
 
-Try it: `scripts/agent-demo/` holds a hand-migrated config with two swapped dependency states and the task given to the agent (`task.md`). `transcript-accepted.jsonl` is a real headless Claude Code run against the guest: NOT EQUIVALENT, the two lines fixed with SLM lines 10 and 16 cited, then EQUIVALENT, 7 of 7 (`evidence/agent/20261215T151611Z`). `transcript.jsonl` is an earlier run where a fixture glitch made the agent refuse to claim success.
+Try it: `scripts/agent-demo/` holds a hand-migrated config with two swapped dependency states and the task given to the agent (`task.md`). `transcript-accepted.jsonl` is a real headless Claude Code run against the guest: NOT EQUIVALENT, the two lines fixed with SLM lines 10 and 16 cited, then EQUIVALENT, 7 of 7 (`evidence/agent/20261215T151611Z`).
 
 Live runs build the QNX probe helper with `qcc`, so start Studio, `verify --guest` and `qshift mcp` from a shell with the QNX SDP environment set (`qnxsdp-env.bat` or `source qnxsdp-env.sh`).
 

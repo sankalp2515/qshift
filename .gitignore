@@ -11,3 +11,37 @@ qshift/.impeccable/review-*.html
 qshift/site/shots/
 qshift/site/.taste-skill/
 **/.taste-skill/
+
+# Demo video build intermediates (stills, narration, mix)
+hack/demo/build/
+hack/demo/v2/rec/
+hack/demo/v2/film/
+hack/demo/v2/*.wav
+hack/demo/v2/*.jpg
+
+# Kept local, not part of the public repository (first-pass audit, 16 Dec)
+/SUBMISSION.md
+/demo.ps1
+/docs/
+/experiments/
+/qnx-hackathon/
+/hack/
+/.claude/
+/qshift/.impeccable/
+/qshift/DESIGN.md
+/qshift/PRODUCT.md
+/qshift/docs/img/report.jpg
+/qshift/docs/img/studio.jpg
+/qshift/evidence/runs/
+/qshift/evidence/studio/
+/qshift/evidence/agent/20261214T214356Z/
+/qshift/evidence/agent/20261214T214420Z/
+/qshift/evidence/real-baseline/report.html
+/qshift/evidence/real-mutated/report.html
+/qshift/evidence/real-mutated/mutated-input.cfg
+/qshift/guest/last-check.txt
+/qshift/scripts/agent-demo/prompt.txt
+/qshift/scripts/agent-demo/stderr.txt
+/qshift/scripts/agent-demo/stderr-accepted.txt
+/qshift/scripts/agent-demo/transcript.jsonl
+*.mp4
