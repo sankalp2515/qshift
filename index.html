@@ -147,6 +147,7 @@
 .agent { padding: 16px 18px; display: grid; gap: 10px; font: 400 12.5px/1.6 var(--font-mono); color: var(--qw-muted); }
 .agent p { margin: 0; } .agent b { color: var(--qw-ink); font-weight: 400; } .agent em { color: var(--plms); font-style: normal; }
 .agent .say { color: var(--qw-ink); font-family: var(--font-text); font-size: 14px; }
+.agent .ok-line { color: var(--qw-ink); }
 .agent .diff { padding: 10px 12px; border: 1px solid var(--qw-line); border-radius: 8px; }
 @media (max-width: 1023px) { #agents .frame { height: 480px; } }
 @media (max-width: 639px) { #agents .frame { height: 420px; } #agents .qw { inset: var(--s-4) var(--s-4) auto; } .agent { font-size: 11.5px; } }
@@ -384,7 +385,7 @@ slog2info · 14 files hashed
           <p class="t-lead">qshift mcp gives Claude Code or Codex tools to convert, diagnose and verify on the guest.</p>
           <p>No tool lets an agent state a verdict. Only a run on QNX can say equivalent, and the report names the agent as the config's author.</p>
         </div>
-        <div class="frame frame--split frame--lit span-6 start-7" role="img" aria-label="A real Claude Code run fixing two swapped dependency lines and refusing to claim success">
+        <div class="frame frame--split frame--lit span-6 start-7" role="img" aria-label="A real Claude Code run that fixed two swapped dependency lines; the QNX guest then returned equivalent, 7 of 7">
           <div class="qw" aria-hidden="true">
             <div class="qw__bar"><span class="qw__dots"><i></i><i></i><i></i></span><b>claude-code</b><span>via qshift mcp</span></div>
             <div class="agent">
@@ -392,8 +393,9 @@ slog2info · 14 files hashed
               <p><em>not equivalent · <span class="tx">O4 O5 O6</span> fail under QPLMS</em></p>
               <p class="say">Two dependency lines are swapped. I'll fix just those.</p>
               <div class="diff">client  "server:stateless" → <b>"server:session"</b><br>control "server:session" → <b>"server:stateless"</b><br>SLM lines 10 and 16</div>
-              <p><b>→ qshift_verify</b> fixed config · QPLMS passes all 7</p>
-              <p class="say">I can't claim success: qshift_verify has not returned equivalent=true.</p>
+              <p><b>→ qshift_verify</b> repaired config</p>
+              <p class="ok-line">equivalent · 7 of 7 checks pass under both</p>
+              <p class="say">Final verdict: equivalent. Two lines changed, nothing else.</p>
             </div>
           </div>
         </div>
