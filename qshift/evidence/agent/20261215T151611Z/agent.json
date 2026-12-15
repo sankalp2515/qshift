@@ -1,0 +1,7 @@
+{
+  "author": "agent",
+  "via": "MCP",
+  "client": "claude-code 2.1.319",
+  "rationale": "The integrator swapped the dependency states; restoring client to server:session and control to server:stateless per SLM lines 10 and 16, changing nothing else.",
+  "submitted": "2026-12-15T15:16:24+00:00"
+}

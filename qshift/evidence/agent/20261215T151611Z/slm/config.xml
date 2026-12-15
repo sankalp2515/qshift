@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SLM:system>
+    <SLM:component name="server">
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ server @TRACE@ @READY@</SLM:args>
+        <SLM:waitfor wait="pathname" polltime="100:5000">@FIXTURE_DIR@/server.ready</SLM:waitfor>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+    <SLM:component name="client">
+        <SLM:depend state="session">server</SLM:depend>
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ client @TRACE@ @READY@</SLM:args>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+    <SLM:component name="control">
+        <SLM:depend state="stateless">server</SLM:depend>
+        <SLM:command>/bin/sh</SLM:command>
+        <SLM:args>@FIXTURE@ control @TRACE@ @READY@</SLM:args>
+        <SLM:stop stop="signal" timeout="3000">15</SLM:stop>
+    </SLM:component>
+</SLM:system>

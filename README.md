@@ -96,7 +96,7 @@ Each run records the guest's `uname` (`QNX qshift 8.0.0 x86pc x86_64`), the SDP 
 cd qshift && python -m qshift mcp --guest qshift-qnx   # MCP over stdio; .mcp.json registers it for Claude Code
 ```
 
-The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift_runs` and `qshift_verify`. No tool lets an agent state a verdict. Each config an agent submits is stored with its rationale, and the report names the agent as the author. [`qshift/scripts/agent-demo/`](qshift/scripts/agent-demo) holds the transcript of a real Claude Code run. It found the two swapped dependency lines (SLM lines 10 and 16), fixed only those, re-verified on the guest, and refused to claim success while the verdict was not EQUIVALENT.
+The tools are `qshift_convert`, `qshift_obligations`, `qshift_diagnose`, `qshift_runs` and `qshift_verify`. No tool lets an agent state a verdict. Each config an agent submits is stored with its rationale, and the report names the agent as the author. [`qshift/scripts/agent-demo/`](qshift/scripts/agent-demo) holds two real headless Claude Code runs. In the accepted run (`transcript-accepted.jsonl`), the agent verified the hand-migrated config on the guest (NOT EQUIVALENT: O4 to O7), changed exactly the two swapped dependency lines, citing SLM lines 10 and 16, and re-verified: EQUIVALENT, 7 of 7 under both supervisors. In an earlier run, the guest's baseline trace had a fixture glitch, and the agent refused to claim success.
 
 ## Repository
 

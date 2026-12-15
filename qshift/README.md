@@ -105,7 +105,9 @@ The guardrails are in code, not in a prompt:
 - The guest and evidence folder are fixed when the server starts, so an agent can't aim the harness at another host.
 - Each submitted config is stored with the agent's name and rationale (`agent.json`), and the report shows it under "Config author".
 
-Try it: `scripts/agent-demo/` holds a hand-migrated config with two swapped dependency states, the task given to the agent (`task.md`), and the transcript of a real headless Claude Code run against the guest (`transcript.jsonl`).
+Try it: `scripts/agent-demo/` holds a hand-migrated config with two swapped dependency states and the task given to the agent (`task.md`). `transcript-accepted.jsonl` is a real headless Claude Code run against the guest: NOT EQUIVALENT, the two lines fixed with SLM lines 10 and 16 cited, then EQUIVALENT, 7 of 7 (`evidence/agent/20261215T151611Z`). `transcript.jsonl` is an earlier run where a fixture glitch made the agent refuse to claim success.
+
+Live runs build the QNX probe helper with `qcc`, so start Studio, `verify --guest` and `qshift mcp` from a shell with the QNX SDP environment set (`qnxsdp-env.bat` or `source qnxsdp-env.sh`).
 
 ## How it works
 
